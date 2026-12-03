@@ -1,0 +1,287 @@
+﻿Сцена;Фон (ID);Примечание
+sc01_road;carriage_to_academy;готовый фон
+sc01_support;carriage_to_academy;готовый фон
+sc01_joke;carriage_to_academy;готовый фон
+sc01_ask_ren;carriage_to_academy;готовый фон
+sc02_test;exam_hall;готовый фон
+sc02_honest;exam_hall;готовый фон
+sc02_lie;exam_hall;готовый фон
+sc02_repeat;exam_hall;готовый фон
+sc03_council;holt_office;готовый фон
+sc03_accept;holt_office;готовый фон
+sc03_refuse;holt_office;готовый фон
+sc03_record;holt_office;готовый фон
+sc04_envelope;holt_office;готовый фон
+sc04_isolation;holt_office;готовый фон
+sc04_note;holt_office;готовый фон
+sc04_silent;holt_office;готовый фон
+sc05_main;ether_observatory_exterior;готовый фон
+sc05_main;ether_common_room;переход внутрь обсерватории
+sc05_echo;ether_common_room;готовый фон
+sc06_roommates;ether_common_room;готовый фон
+sc06_echo_choice;ether_common_room;готовый фон
+sc06_first_choice;ether_common_room;готовый фон
+sc06_lira;ether_common_room;готовый фон
+sc06_mark;ether_common_room;готовый фон
+sc06_nika;ether_common_room;готовый фон
+sc06_room;ether_common_room;готовый фон
+sc07_tour;locked_stairs_corridor;готовый фон
+sc07_lira;lyra_dream_room;готовый фон
+sc07_mark;mark_emotion_room;готовый фон
+sc07_nika;nika_probability_room;готовый фон
+sc07_stairs;locked_stairs_corridor;готовый фон
+sc08_lesson;veld_classroom;готовый фон
+sc08_dean;veld_classroom;готовый фон
+sc08_power;veld_classroom;готовый фон
+sc08_note;veld_classroom;готовый фон
+sc08_veld;veld_classroom;готовый фон
+sc09_practice;ether_practice_room;готовый фон
+sc09_sync;ether_practice_room;готовый фон
+sc09_weaken;ether_practice_room;готовый фон
+sc09_overreach;ether_practice_room;готовый фон
+sc10_alex;academy_main_hall;готовый фон
+sc10_calm;academy_main_hall;готовый фон
+sc10_ignore;academy_main_hall;готовый фон
+sc10_anger;academy_main_hall;готовый фон
+sc10_ask_fire;academy_main_hall;готовый фон
+sc11_aftermath;academy_exit_corridor;готовый фон
+sc11_holt_strict;academy_exit_corridor;готовый фон
+sc11_holt_calm;academy_exit_corridor;готовый фон
+sc11_choices;academy_exit_corridor;готовый фон
+sc11_admit;academy_exit_corridor;готовый фон
+sc11_ren;academy_exit_corridor;готовый фон
+sc11_ren_distant;academy_exit_corridor;готовый фон
+sc11_alex_private;academy_exit_corridor;готовый фон
+sc11_alex_refuses;academy_exit_corridor;готовый фон
+sc11_leave;ether_observatory_exterior;готовый фон
+sc12_first_dream;dream_corridor;готовый фон
+sc12_first_menu;dream_corridor;готовый фон
+sc12_after_echo;dream_corridor;готовый фон
+sc12_talk;dream_corridor;готовый фон
+sc12_accept_fear;dream_corridor;готовый фон
+sc12_wake;dream_corridor;готовый фон
+sc12_memory;dream_corridor;готовый фон
+sc12_surrender;dream_corridor;готовый фон
+sc13_wake;tom_room;готовый фон
+sc13_lira;ether_common_room;готовый фон
+sc13_mark;ether_common_room;готовый фон
+sc13_nika;ether_common_room;готовый фон
+sc13_nika_echo;ether_common_room;готовый фон
+sc14_morning;ether_common_room;готовый фон
+sc14_dream;lyra_dream_room;готовый фон
+sc14_dream;lucid_dream_training;переход в сон
+sc14_emotion;mark_emotion_room;готовый фон
+sc14_probability;nika_probability_room;готовый фон
+sc15_library;academy_library;готовый фон
+sc15_catalog;academy_library;готовый фон
+sc15_follow;library_service_staircase;готовый фон
+sc15_forbidden;library_forbidden_door;готовый фон
+sc16_main;library_forbidden_door;готовый фон
+sc16_first_menu;library_forbidden_door;готовый фон
+sc16_echo_menu;library_forbidden_door;готовый фон
+sc16_librarian;academy_library;готовый фон
+sc16_restricted;library_restricted_archive;готовый фон
+sc16_follow_kane;library_service_staircase;готовый фон
+sc16_memory;academy_library;готовый фон
+sc17_search_routes;academy_library;готовый фон
+sc17_journals;academy_library;готовый фон
+sc17_crystal_log;academy_library;готовый фон
+sc17_book_fragments;academy_library;готовый фон
+sc17_no_book;academy_library;готовый фон
+sc18_kane_office;kane_office;готовый фон
+sc18_ask_dean;kane_office;готовый фон
+sc18_contradiction;kane_office;готовый фон
+sc18_crystals;kane_office;готовый фон
+sc18_no_proof;kane_office;готовый фон
+sc18_pretend;kane_office;готовый фон
+sc18_accuse;kane_office;готовый фон
+sc19_investigation_hub;ether_investigation_room;готовый фон
+sc19a_mira;academy_water_canals;готовый фон
+sc19a_open;academy_water_canals;готовый фон
+sc19a_proof;academy_water_canals;готовый фон
+sc19a_distance;academy_water_canals;готовый фон
+sc19b_dead_patch;academy_dead_park;готовый фон
+sc19b_sample;academy_dead_park;готовый фон
+sc19b_veld;academy_dead_park;готовый фон
+sc19b_alex;academy_dead_park;готовый фон
+sc19b_alex_distant;academy_dead_park;готовый фон
+sc19c_kane_watch;central_tower_service_gate;готовый фон
+sc19c_follow;central_tower_service_gate;готовый фон
+sc19c_helper;central_tower_service_gate;готовый фон
+sc19c_ren;central_tower_service_gate;готовый фон
+sc19c_alex;central_tower_service_gate;готовый фон
+sc19c_resonate;central_tower_service_gate;готовый фон
+sc19c_weak;central_tower_service_gate;готовый фон
+sc20_second_lead;ether_investigation_room;готовый фон
+sc20_after_mira;ether_investigation_room;готовый фон
+sc20_after_patch;ether_investigation_room;готовый фон
+sc20_after_kane;ether_investigation_room;готовый фон
+sc21_evidence_board;ether_investigation_room;готовый фон
+sc21_compare;ether_investigation_room;готовый фон
+sc21_group;ether_investigation_room;готовый фон
+sc21_proof_three;ether_investigation_room;готовый фон
+sc21_proof_two;ether_investigation_room;готовый фон
+sc21_single;ether_investigation_room;готовый фон
+sc22_trap;dream_corridor_trap;готовый фон
+sc22_menu_dream;dream_corridor_trap;готовый фон
+sc22_menu_emotion;dream_corridor_trap;готовый фон
+sc22_menu_probability;dream_corridor_trap;готовый фон
+sc22_menu_after_echo;dream_corridor_trap;готовый фон
+sc22_dream;dream_corridor_trap;готовый фон
+sc22_emotion;dream_corridor_trap;готовый фон
+sc22_probability;dream_corridor_trap;готовый фон
+sc22_echo_escape;dream_corridor_trap;готовый фон
+sc22_force;dream_corridor_trap;готовый фон
+sc22_force_weak;dream_corridor_trap;готовый фон
+sc22_surrender;dream_corridor_trap;готовый фон
+sc23_after_trap;ether_common_room;готовый фон
+sc23_all;ether_common_room;готовый фон
+sc23_one;ether_common_room;готовый фон
+sc23_one_lira;ether_common_room;готовый фон
+sc23_one_mark;ether_common_room;готовый фон
+sc23_one_nika;ether_common_room;готовый фон
+sc23_hide;ether_common_room;готовый фон
+sc24_dean_signal;underground_pendulum_chamber;готовый фон
+sc24_veld;underground_pendulum_chamber;готовый фон
+sc24_resonate;underground_pendulum_chamber;готовый фон
+sc24_record_success;underground_pendulum_chamber;готовый фон
+sc24_failed;underground_pendulum_chamber;готовый фон
+sc25_hidden_way;dean_hidden_passage;готовый фон
+sc25_menu_stairs;dean_hidden_passage;готовый фон
+sc25_menu_probability;dean_hidden_passage;готовый фон
+sc25_menu_water;dean_hidden_passage;готовый фон
+sc25_menu_signal;dean_hidden_passage;готовый фон
+sc25_menu_ring;dean_hidden_passage;готовый фон
+sc25_menu_force;dean_hidden_passage;готовый фон
+sc25_open_stairs;locked_stairs_corridor;готовый фон
+sc25_open_probability;dean_hidden_passage;готовый фон
+sc25_open_water;underground_water_passage;готовый фон
+sc25_open_signal;dean_hidden_passage;готовый фон
+sc25_open_ring;dean_hidden_passage;готовый фон
+sc25_open_force;dean_hidden_passage;готовый фон
+sc26_dean_room;dean_secret_room;готовый фон
+sc26_diary;dean_secret_room;готовый фон
+sc26_artifact;dean_secret_room;готовый фон
+sc26_scheme;dean_secret_room;готовый фон
+sc27_dean_message;underground_pendulum_chamber;готовый фон
+sc27_projection;underground_pendulum_chamber;готовый фон
+sc27_message;underground_pendulum_chamber;готовый фон
+sc27_promise;underground_pendulum_chamber;готовый фон
+sc27_safety;underground_pendulum_chamber;готовый фон
+sc27_blame;underground_pendulum_chamber;готовый фон
+sc27_return_to_observatory;ether_investigation_room;готовый фон
+sc28_menu;ether_investigation_room;готовый фон
+sc28_echo_menu;ether_investigation_room;готовый фон
+sc28_all;ether_investigation_room;готовый фон
+sc28_team_ready;ether_investigation_room;готовый фон
+sc28_echo_tell;ether_investigation_room;готовый фон
+sc28_one;ether_investigation_room;готовый фон
+sc28_one_lira;ether_investigation_room;готовый фон
+sc28_one_mark;ether_investigation_room;готовый фон
+sc28_one_nika;ether_investigation_room;готовый фон
+sc28_one_mira;ether_investigation_room;готовый фон
+sc28_one_alex;ether_investigation_room;готовый фон
+sc28_one_ren;ether_investigation_room;готовый фон
+sc28_one_refused;ether_investigation_room;готовый фон
+sc28_cautious;ether_investigation_room;готовый фон
+sc28_alone;ether_investigation_room;готовый фон
+sc29_plan;academy_exterior;готовый фон
+sc29_stealth;ether_investigation_room;готовый фон
+sc29_stealth_good;ether_investigation_room;готовый фон
+sc29_diversion;ether_investigation_room;готовый фон
+sc29_diversion_good;ether_investigation_room;готовый фон
+sc29_runes;ether_investigation_room;готовый фон
+sc29_runes_good;ether_investigation_room;готовый фон
+sc29_improvised;ether_investigation_room;готовый фон
+sc30_holt;holt_office;готовый фон
+sc30_convince;holt_office;готовый фон
+sc30_evidence;holt_office;готовый фон
+sc30_hesitates;holt_office;готовый фон
+sc30_threat;holt_office;готовый фон
+sc30_fear;holt_office;готовый фон
+sc31_prepare;central_tower_service_gate;готовый фон
+sc31_stealth;act3_tower_service_corridor;временный фон III акта
+sc31_stealth_map;act3_tower_service_corridor;временный фон III акта
+sc31_map_success;act3_tower_service_corridor;временный фон III акта
+sc31_stealth_dream;act3_tower_service_corridor;временный фон III акта
+sc31_dream_success;act3_tower_service_corridor;временный фон III акта
+sc31_stealth_fast;act3_tower_service_corridor;временный фон III акта
+sc31_diversion;act3_elemental_diversion_hall;временный фон III акта
+sc31_div_mark;act3_elemental_diversion_hall;временный фон III акта
+sc31_div_alex;act3_elemental_diversion_hall;временный фон III акта
+sc31_div_ren;act3_elemental_diversion_hall;временный фон III акта
+sc31_div_solo;act3_elemental_diversion_hall;временный фон III акта
+sc31_runes;act3_tower_rune_lock;временный фон III акта
+sc31_rune_success;act3_tower_rune_lock;временный фон III акта
+sc31_rune_force;act3_tower_rune_lock;временный фон III акта
+sc31_improvised;act3_tower_rune_lock;временный фон III акта
+sc31_improv_wait;act3_tower_rune_lock;временный фон III акта
+sc31_improv_success;act3_tower_rune_lock;временный фон III акта
+sc31_improv_force;act3_tower_rune_lock;временный фон III акта
+sc32_barrier;act3_tower_final_barrier;временный фон III акта
+sc32_key_menu;act3_tower_final_barrier;временный фон III акта
+sc32_basic_menu;act3_tower_final_barrier;временный фон III акта
+sc32_use_key;act3_tower_final_barrier;временный фон III акта
+sc32_resonance;act3_tower_final_barrier;временный фон III акта
+sc32_force;act3_tower_final_barrier;временный фон III акта
+sc33_confront;central_tower_crystal_chamber;готовый фон
+sc33_listen;central_tower_crystal_chamber;готовый фон
+sc33_proof;central_tower_crystal_chamber;готовый фон
+sc33_proof_weak;central_tower_crystal_chamber;готовый фон
+sc33_demand;central_tower_crystal_chamber;готовый фон
+sc33_offer;central_tower_crystal_chamber;готовый фон
+sc34_last_loop;central_tower_crystal_chamber;готовый фон
+sc34_first_menu;central_tower_crystal_chamber;готовый фон
+sc34_with_artifact;central_tower_crystal_chamber;готовый фон
+sc34_after_echo;central_tower_crystal_chamber;готовый фон
+sc34_after_plain;central_tower_crystal_chamber;готовый фон
+sc34_after_artifact;central_tower_crystal_chamber;готовый фон
+sc34_attack;central_tower_crystal_chamber;готовый фон
+sc34_attack_again;central_tower_crystal_chamber;готовый фон
+sc34_attack_weak;central_tower_crystal_chamber;готовый фон
+sc34_call_team;central_tower_crystal_chamber;готовый фон
+sc34_no_team;central_tower_crystal_chamber;готовый фон
+sc34_team_success;central_tower_crystal_chamber;готовый фон
+sc34_support_lira;central_tower_crystal_chamber;готовый фон
+sc34_support_mark;central_tower_crystal_chamber;готовый фон
+sc34_support_nika;central_tower_crystal_chamber;готовый фон
+sc34_support_mira;central_tower_crystal_chamber;готовый фон
+sc34_support_alex;central_tower_crystal_chamber;готовый фон
+sc34_support_ren;central_tower_crystal_chamber;готовый фон
+sc34_kane_redeemed;central_tower_crystal_chamber;готовый фон
+sc34_kane_closed;central_tower_crystal_chamber;готовый фон
+sc34_artifact;central_tower_crystal_chamber;готовый фон
+sc35_free_dean;central_tower_crystal_chamber;готовый фон
+sc35_menu_sync;central_tower_crystal_chamber;готовый фон
+sc35_menu_basic;central_tower_crystal_chamber;готовый фон
+sc35_sync_success;central_tower_crystal_chamber;готовый фон
+sc35_kane_help;central_tower_crystal_chamber;готовый фон
+sc35_kane_refuses;central_tower_crystal_chamber;готовый фон
+sc35_sacrifice;central_tower_crystal_chamber;готовый фон
+sc35_seal;central_tower_crystal_chamber;готовый фон
+sc36_final_choice;central_tower_crystal_chamber;готовый фон
+sc36_full_menu;central_tower_crystal_chamber;готовый фон
+sc36_offer_menu;central_tower_crystal_chamber;готовый фон
+sc36_restricted;central_tower_crystal_chamber;готовый фон
+sc36_share;central_tower_crystal_chamber;готовый фон
+sc36_return;central_tower_crystal_chamber;готовый фон
+sc36_guardian;central_tower_crystal_chamber;готовый фон
+sc36_destroy;central_tower_crystal_chamber;готовый фон
+sc36_join;central_tower_crystal_chamber;готовый фон
+scEnd_common_resonance;central_tower_crystal_chamber;готовый фон
+scEnd_common_resonance;act3_ending_common;временный фон эпилога
+scEnd_spark;central_tower_crystal_chamber;готовый фон
+scEnd_spark_sacrifice;act3_ending_spark;временный фон III акта
+scEnd_spark_dean;act3_ending_spark;временный фон III акта
+scEnd_spark_close;act3_ending_spark;временный фон III акта
+scEnd_spark_friends;act3_ending_spark;временный фон III акта
+scEnd_spark_friend;act3_ending_spark;временный фон III акта
+scEnd_spark_title;act3_ending_spark;временный фон III акта
+scEnd_guardian;act3_ending_guardian;временный фон III акта
+scEnd_guardian_team;act3_ending_guardian;временный фон III акта
+scEnd_guardian_friend;act3_ending_guardian;временный фон III акта
+scEnd_guardian_title;act3_ending_guardian;временный фон III акта
+scEnd_quiet_crystal;act3_ending_quiet;временный фон III акта
+scEnd_quiet_saved;act3_ending_quiet;временный фон III акта
+scEnd_quiet_title;act3_ending_quiet;временный фон III акта
+scEnd_grey_circle;act3_ending_grey;временный фон III акта
