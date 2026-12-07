@@ -22,49 +22,48 @@ aboutTitle="Об игре"
 aboutText="Академия Эфира — нелинейная визуальная новелла о принятии себя, доверии и магическом равновесии.[br][br]Сценарий: курсовая работа."
 
 [bg]
-academy_dead_park file=assets/backgrounds/academy_dead_park.webp focusx=0.560
-academy_exit_corridor file=assets/backgrounds/academy_exit_corridor.webp focusx=0.640
+# Вертикальные фоны 10:16, 1080 × 1728.
+academy_dead_park file=assets/backgrounds/academy_dead_park.webp focusx=0.500
+academy_exit_corridor file=assets/backgrounds/academy_exit_corridor.webp focusx=0.500
 academy_exterior file=assets/backgrounds/academy_exterior.webp focusx=0.500
-academy_library file=assets/backgrounds/academy_library.webp focusx=0.520
+academy_library file=assets/backgrounds/academy_library.webp focusx=0.500
 academy_main_hall file=assets/backgrounds/academy_main_hall.webp focusx=0.500
-academy_water_canals file=assets/backgrounds/academy_water_canals.webp focusx=0.530
-carriage_to_academy file=assets/backgrounds/carriage_to_academy.webp focusx=0.670
+academy_water_canals file=assets/backgrounds/academy_water_canals.webp focusx=0.500
+carriage_to_academy file=assets/backgrounds/carriage_to_academy.webp focusx=0.500
 central_tower_crystal_chamber file=assets/backgrounds/central_tower_crystal_chamber.webp focusx=0.500
-central_tower_service_gate file=assets/backgrounds/central_tower_service_gate.webp focusx=0.530
-dean_hidden_passage file=assets/backgrounds/dean_hidden_passage.webp focusx=0.480
-dean_secret_room file=assets/backgrounds/dean_secret_room.webp focusx=0.660
+central_tower_service_gate file=assets/backgrounds/central_tower_service_gate.webp focusx=0.500
+dean_hidden_passage file=assets/backgrounds/dean_hidden_passage.webp focusx=0.500
+dean_secret_room file=assets/backgrounds/dean_secret_room.webp focusx=0.500
 dream_corridor file=assets/backgrounds/dream_corridor.webp focusx=0.500
-dream_corridor_trap file=assets/backgrounds/dream_corridor_trap.webp focusx=0.520
-ether_common_room file=assets/backgrounds/ether_common_room.webp focusx=0.530
-ether_investigation_room file=assets/backgrounds/ether_investigation_room.webp focusx=0.530
-ether_observatory_exterior file=assets/backgrounds/ether_observatory_exterior.webp focusx=0.690
+dream_corridor_trap file=assets/backgrounds/dream_corridor_trap.webp focusx=0.500
+ether_common_room file=assets/backgrounds/ether_common_room.webp focusx=0.500
+ether_investigation_room file=assets/backgrounds/ether_investigation_room.webp focusx=0.500
+ether_observatory_exterior file=assets/backgrounds/ether_observatory_exterior.webp focusx=0.500
 ether_practice_room file=assets/backgrounds/ether_practice_room.webp focusx=0.500
 exam_hall file=assets/backgrounds/exam_hall.webp focusx=0.500
-holt_office file=assets/backgrounds/holt_office.webp focusx=0.510
-kane_office file=assets/backgrounds/kane_office.webp focusx=0.630
-library_forbidden_door file=assets/backgrounds/library_forbidden_door.webp focusx=0.770
-library_restricted_archive file=assets/backgrounds/library_restricted_archive.webp focusx=0.570
-library_service_staircase file=assets/backgrounds/library_service_staircase.webp focusx=0.600
-locked_stairs_corridor file=assets/backgrounds/locked_stairs_corridor.webp focusx=0.590
-lucid_dream_training file=assets/backgrounds/lucid_dream_training.webp focusx=0.650
-lyra_dream_room file=assets/backgrounds/lyra_dream_room.webp focusx=0.630
-mark_emotion_room file=assets/backgrounds/mark_emotion_room.webp focusx=0.550
-nika_probability_room file=assets/backgrounds/nika_probability_room.webp focusx=0.630
-tom_room file=assets/backgrounds/tom_room.webp focusx=0.550
-underground_pendulum_chamber file=assets/backgrounds/underground_pendulum_chamber.webp focusx=0.490
-underground_water_passage file=assets/backgrounds/underground_water_passage.webp focusx=0.590
-veld_classroom file=assets/backgrounds/veld_classroom.webp focusx=0.550
-
-# Временные назначения III акта: заменить file= при готовности новых фонов.
-act3_tower_service_corridor file=assets/backgrounds/underground_water_passage.webp focusx=0.590
-act3_tower_rune_lock file=assets/backgrounds/dean_hidden_passage.webp focusx=0.480
-act3_tower_final_barrier file=assets/backgrounds/dean_hidden_passage.webp focusx=0.480
-act3_elemental_diversion_hall file=assets/backgrounds/exam_hall.webp focusx=0.500
-act3_ending_common file=assets/backgrounds/ether_observatory_exterior.webp focusx=0.690
-act3_ending_spark file=assets/backgrounds/ether_common_room.webp focusx=0.530
-act3_ending_guardian file=assets/backgrounds/central_tower_crystal_chamber.webp focusx=0.500
-act3_ending_quiet file=assets/backgrounds/central_tower_crystal_chamber.webp focusx=0.500
-act3_ending_grey file=assets/backgrounds/central_tower_crystal_chamber.webp focusx=0.500
+holt_office file=assets/backgrounds/holt_office.webp focusx=0.500
+kane_office file=assets/backgrounds/kane_office.webp focusx=0.500
+library_forbidden_door file=assets/backgrounds/library_forbidden_door.webp focusx=0.500
+library_restricted_archive file=assets/backgrounds/library_restricted_archive.webp focusx=0.500
+library_service_staircase file=assets/backgrounds/library_service_staircase.webp focusx=0.500
+locked_stairs_corridor file=assets/backgrounds/locked_stairs_corridor.webp focusx=0.500
+lucid_dream_training file=assets/backgrounds/lucid_dream_training.webp focusx=0.500
+lyra_dream_room file=assets/backgrounds/lyra_dream_room.webp focusx=0.500
+mark_emotion_room file=assets/backgrounds/mark_emotion_room.webp focusx=0.500
+nika_probability_room file=assets/backgrounds/nika_probability_room.webp focusx=0.500
+tom_room file=assets/backgrounds/tom_room.webp focusx=0.500
+underground_pendulum_chamber file=assets/backgrounds/underground_pendulum_chamber.webp focusx=0.500
+underground_water_passage file=assets/backgrounds/underground_water_passage.webp focusx=0.500
+veld_classroom file=assets/backgrounds/veld_classroom.webp focusx=0.500
+act3_tower_service_corridor file=assets/backgrounds/act3_tower_service_corridor.webp focusx=0.500
+act3_tower_rune_lock file=assets/backgrounds/act3_tower_rune_lock.webp focusx=0.500
+act3_tower_final_barrier file=assets/backgrounds/act3_tower_final_barrier.webp focusx=0.500
+act3_elemental_diversion_hall file=assets/backgrounds/act3_elemental_diversion_hall.webp focusx=0.500
+act3_ending_common file=assets/backgrounds/act3_ending_common.webp focusx=0.500
+act3_ending_spark file=assets/backgrounds/act3_ending_spark.webp focusx=0.500
+act3_ending_guardian file=assets/backgrounds/act3_ending_guardian.webp focusx=0.500
+act3_ending_quiet file=assets/backgrounds/act3_ending_quiet.webp focusx=0.500
+act3_ending_grey file=assets/backgrounds/act3_ending_grey.webp focusx=0.500
 
 [char]
 tom name="Том" color=#9B8FCF
@@ -100,15 +99,15 @@ grey emotion=neutral file=assets/characters/grey/grey_neutral.webp pos=center fo
 grey emotion=threatening file=assets/characters/grey/grey_threatening.webp pos=center focusx=0.49000 focusy=0.35882 scale=0.70588
 grey emotion=weakened file=assets/characters/grey/grey_weakened.webp pos=center focusx=0.50420 focusy=0.39303 scale=0.77429
 holt emotion=angry file=assets/characters/holt/holt_angry.webp pos=center focusx=0.49930 focusy=0.39034 scale=0.76892
-holt emotion=neutral file=assets/characters/holt/holt_neutral.webp pos=center focusx=0.50036 focusy=0.41641 scale=0.82106
+holt emotion=neutral file=assets/characters/holt/holt_neutral.webp pos=center focusx=0.50039 focusy=0.39484 scale=0.78968
 holt emotion=remorseful file=assets/characters/holt/holt_remorseful.webp pos=center focusx=0.49773 focusy=0.46623 scale=0.92070
-holt emotion=thoughtful file=assets/characters/holt/holt_thoughtful.webp pos=center focusx=0.52711 focusy=0.46584 scale=0.91991
+holt emotion=thoughtful file=assets/characters/holt/holt_thoughtful.webp pos=center focusx=0.51751 focusy=0.45748 scale=0.91495
 kane emotion=angry file=assets/characters/kane/kane_angry.webp pos=center focusx=0.53277 focusy=0.35389 scale=0.69601
-kane emotion=defeated file=assets/characters/kane/kane_defeated.webp pos=center focusx=0.57173 focusy=0.46406 scale=0.91636
-kane emotion=neutral file=assets/characters/kane/kane_neutral.webp pos=center focusx=0.48624 focusy=0.39280 scale=0.77383
+kane emotion=defeated file=assets/characters/kane/kane_defeated.webp pos=center focusx=0.50381 focusy=0.45476 scale=0.90952
+kane emotion=neutral file=assets/characters/kane/kane_neutral.webp pos=center focusx=0.50312 focusy=0.38641 scale=0.77282
 kane emotion=persuasive file=assets/characters/kane/kane_persuasive.webp pos=center focusx=0.49166 focusy=0.43698 scale=0.86220
 kane emotion=remorseful file=assets/characters/kane/kane_remorseful.webp pos=center focusx=0.50542 focusy=0.43741 scale=0.86306
-kane emotion=scared file=assets/characters/kane/kane_scared.webp pos=center focusx=0.50083 focusy=0.40234 scale=0.79291
+kane emotion=scared file=assets/characters/kane/kane_scared.webp pos=center focusx=0.49958 focusy=0.39676 scale=0.79352
 lira emotion=dream_focus file=assets/characters/lira/lira_dream_focus.webp pos=center focusx=0.45800 focusy=0.35291 scale=0.69405
 lira emotion=happy file=assets/characters/lira/lira_happy.webp pos=center focusx=0.54098 focusy=0.41735 scale=0.82294
 lira emotion=neutral file=assets/characters/lira/lira_neutral.webp pos=center focusx=0.49323 focusy=0.38183 scale=0.75189
@@ -169,6 +168,10 @@ lesson_topic = 0
 practice_style = 0
 shared_dream = 0
 entry_method = 0
+
+# Порядок событий первого дня; при первом Эхе сбрасывается.
+a1_lesson_done = 0
+a1_hall_done = 0
 
 # Развитие Тома
 resonance_control = 0
@@ -317,14 +320,14 @@ hide all
 tom: "Я тоже боюсь провалиться. Только заранее сдаваться не хочу."
 show ren grateful
 ren: "У меня рядом с защитными печатями всё гаснет. Значит, я не один такой."
-goto sc02_test
+goto sc01_arrival_choice
 
 scene sc01_joke
 bg carriage_to_academy
 show ren grateful
 tom: "Если нас выгонят, откроем магическую школу для белок."
 "Рен усмехается, но снова стискивает ремень сумки. Мы ещё чужие друг другу."
-goto sc02_test
+goto sc01_arrival_direct
 
 scene sc01_ask_ren
 set clue_ren = 1
@@ -333,14 +336,35 @@ bg carriage_to_academy
 show ren nervous
 ren: "Я прохожу мимо печатей — и они отключаются. Все думают, будто я нарочно."
 tom: "Похоже, нам обоим придётся доказать, что мы не ошибка."
+goto sc01_arrival_choice
+
+scene sc01_arrival_choice
+bg academy_exterior
+hide all
+"У ворот Рен замечает защитную печать у входа. До начала испытания ещё есть несколько минут."
+menu
+"Подойти к печати вместе с Реном" -> sc01_ren_trace
+"Не задерживаться и идти на испытание" -> sc02_test
+
+scene sc01_ren_trace
+set ren_trace_found = 1
+set rel_ren = rel_ren + 1
+bg academy_exit_corridor
+show ren nervous
+ren: "Видишь серебряную пыль у печати? Она тянется к центральному корпусу. Раньше я думал, что это из-за меня."
+"Я запоминаю след. Нужно успеть на испытание."
+goto sc02_test
+
+scene sc01_arrival_direct
+bg academy_exterior
+hide all
+"У ворот мы выходим из дилижанса. Рен торопится к регистрации, и я следую за ним."
 goto sc02_test
 
 scene sc02_test
 hide all
-bg academy_exterior
-"У ворот мы с Реном выходим из дилижанса. После регистрации нас направляют на вступительное испытание."
 bg exam_hall
-"В экзаменационном зале кандидаты по очереди зажигают пламя. Когда наступает моя очередь, вместо искры появляется туман: он связывает чужие огни серебряными нитями. Все вспыхивают разом, центральный кристалл на миг темнеет."
+"После регистрации начинается испытание. Кандидаты по очереди зажигают пламя. Когда наступает моя очередь, вместо искры появляется туман: он связывает чужие огни серебряными нитями. Все вспыхивают разом, центральный кристалл на миг темнеет."
 show holt thoughtful
 holt: "Остановитесь. Что вы только что сделали?"
 show veld fascinated
@@ -359,7 +383,7 @@ hide all
 tom: "Я не управлял этим. Даже не понял, что сделал. Но готов разобраться."
 show holt neutral
 holt: "Честный ответ. Не самый спокойный, зато полезный."
-goto sc03_council
+goto sc02_wait
 
 scene sc02_lie
 bg exam_hall
@@ -367,7 +391,7 @@ show holt angry
 "Я пытаюсь убедить директора, что это случайная ошибка."
 holt: "Отговорки не делают нестабильную магию безопаснее."
 "Вельд смотрит на серебряные нити. Его молчание тревожит сильнее замечания директора."
-goto sc03_council
+goto sc02_wait
 
 scene sc02_repeat
 set resonance_control = resonance_control + 1
@@ -376,12 +400,31 @@ hide all
 "Я пробую снова: улавливаю ритм чужих заклинаний. Пламя гаснет и вновь загорается — на секунду поток подчиняется мне."
 show veld focused
 veld: "Ты перенаправляешь энергию, не создавая её. Запомни это."
+goto sc02_wait
+
+scene sc02_wait
+if ren_trace_found == 1 -> sc03_council
+if clue_ren == 0 -> sc03_council
+bg academy_exit_corridor
+hide all
+"Пока преподаватели обсуждают результаты, я замечаю Рена у входа."
+menu
+"Сверить увиденное на испытании с рассказом Рена" -> sc02_ren_trace
+"Дождаться вызова к директору" -> sc03_council
+
+scene sc02_ren_trace
+set ren_trace_found = 1
+set rel_ren = rel_ren + 1
+bg academy_exit_corridor
+show ren nervous
+ren: "Смотри, у печати серебряная пыль. Она тянется к центральному корпусу, а не ко мне."
+"Запоминаю след и возвращаюсь ждать решения преподавателей."
 goto sc03_council
 
 scene sc03_council
 bg holt_office
 hide all
-"Испытание заканчивается. Пока преподаватели совещаются, я жду решения; к полудню меня вызывают в кабинет Холта, где уже находится Вельд. За окнами видны башни Игниса, Аквы, Терры и Вента, а пятого факультета на гербе нет."
+"После испытания преподаватели обсуждают результаты; к полудню меня вызывают в кабинет Холта, где уже находится Вельд. За окнами видны башни Игниса, Аквы, Терры и Вента, а пятого факультета на гербе нет."
 show holt neutral
 holt: "Мы решили зачислить тебя на Эфир. Там изучают способности, которые не укладываются в привычную систему."
 menu
@@ -523,7 +566,7 @@ bg ether_common_room
 show lira supportive
 lira: "Хочешь узнать, как работают сны? У нас есть правило: чужую дверь открывают только с разрешения. Даже во сне."
 "С ней легко разговаривать: впервые меня слушают без насмешки."
-goto sc07_tour
+goto sc06_lira_plan
 
 scene sc06_mark
 set first_bond = 2
@@ -532,7 +575,7 @@ bg ether_common_room
 show mark serious
 mark: "Я могу чувствовать чужой страх, но помогать — не значит забирать его без спроса. Запомни."
 "Я держу лампу, пока он осторожно соединяет провод."
-goto sc07_tour
+goto sc06_mark_plan
 
 scene sc06_nika
 set first_bond = 3
@@ -541,7 +584,7 @@ bg ether_common_room
 show nika overwhelmed
 nika: "С чашкой всё просто: я увидела несколько исходов. Но выбирать между ними всё равно приходится самой."
 "Её рука всё ещё дрожит после пойманной чашки."
-goto sc07_tour
+goto sc06_nika_plan
 
 scene sc06_room
 set first_bond = 4
@@ -550,12 +593,48 @@ set floor_ring_found = 1
 bg ether_common_room
 hide all
 "Под ковром обнаруживается металлическое кольцо люка со старой печатью. Я запоминаю место."
-goto sc07_tour
+goto sc06_room_plan
+
+scene sc06_lira_plan
+bg ether_common_room
+hide all
+menu
+"Пойти с Лирой в зал снов" -> sc07_lira
+"Осмотреть другую часть обсерватории" -> sc07_tour
+"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
+"Сначала пойти в главный корпус" -> sc10_alex
+
+scene sc06_mark_plan
+bg ether_common_room
+hide all
+menu
+"Продолжить разговор с Марком в комнате практики" -> sc07_mark
+"Осмотреть другую часть обсерватории" -> sc07_tour
+"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
+"Сначала пойти в главный корпус" -> sc10_alex
+
+scene sc06_nika_plan
+bg ether_common_room
+hide all
+menu
+"Посмотреть карту вероятностей Ники" -> sc07_nika
+"Осмотреть другую часть обсерватории" -> sc07_tour
+"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
+"Сначала пойти в главный корпус" -> sc10_alex
+
+scene sc06_room_plan
+bg ether_common_room
+hide all
+menu
+"Проверить лестницу и старую печать" -> sc07_stairs
+"Осмотреть другую часть обсерватории" -> sc07_tour
+"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
+"Сначала пойти в главный корпус" -> sc10_alex
 
 scene sc07_tour
 bg locked_stairs_corridor
 hide all
-"После знакомства ребята предлагают осмотреть обсерваторию. За книжными полками мы выходим в коридор с запертой дверью; Ника говорит, что в разных вариантах будущего он ведёт в разные места."
+"У меня есть время осмотреть обсерваторию. За книжными полками — коридор с запертой дверью; по словам Ники, в разных вариантах будущего он ведёт в разные места."
 menu
 "Пойти с Лирой в зал снов" -> sc07_lira
 "Зайти к Марку на практику эмоций" -> sc07_mark
@@ -571,7 +650,7 @@ bg lyra_dream_room
 show lira dream_focus
 lira: "Сон показывает решение, но никого не заставляет его принять."
 "За одной дверью слышен детский смех; Лира поспешно отступает."
-goto sc08_lesson
+goto sc05_day_plan
 
 scene sc07_mark
 set tour_route = 2
@@ -582,7 +661,7 @@ bg mark_emotion_room
 show mark remorse
 mark: "Два года назад я перенёс свой страх другому человеку. Я больше так не поступлю."
 "Его сдержанность впервые кажется не холодностью, а осторожностью."
-goto sc08_lesson
+goto sc05_day_plan
 
 scene sc07_nika
 set tour_route = 3
@@ -593,7 +672,7 @@ bg nika_probability_room
 "Ника показывает свою карту."
 show nika thoughtful
 nika: "Смотри. Коридор раздваивается на бумаге, хотя в доме он один. Кто-то обрезал остальные пути."
-goto sc08_lesson
+goto sc05_day_plan
 
 scene sc07_stairs
 set tour_route = 4
@@ -603,12 +682,57 @@ set clue_dean = 1
 bg locked_stairs_corridor
 hide all
 "Проверяю дверь: за ней лестница к запертому подземному помещению. На ступени лежит ткань с прежним гербом Эфира."
+goto sc05_day_plan
+
+# План первого дня: экскурсия необязательна, занятие и встреча в холле обязательны.
+# Проверки исключают повторное начисление характеристик и бесконечные круги.
+scene sc05_day_plan
+if a1_lesson_done == 1 -> sc05_after_class
+if a1_hall_done == 1 -> sc05_before_class_after_hall
+if tour_route > 0 -> sc05_before_class_after_tour
 goto sc08_lesson
 
+scene sc05_before_class_after_tour
+bg ether_common_room
+hide all
+"После экскурсии я возвращаюсь в гостиную. До вечера ещё есть время."
+menu
+"Сначала пойти на занятие к Вельду" -> sc08_lesson
+"Сначала сходить в главный корпус" -> sc10_alex
+
+scene sc05_before_class_after_hall
+if tour_route > 0 -> sc08_lesson
+bg ether_common_room
+hide all
+"Вернувшись из главного корпуса, я решаю, чем заняться до вводного занятия."
+menu
+"Осмотреть обсерваторию" -> sc07_tour
+"Не откладывать занятие с Вельдом" -> sc08_lesson
+
+scene sc05_after_class
+if a1_hall_done == 1 -> sc05_after_class_hall
+if tour_route > 0 -> sc10_alex
+bg ether_common_room
+hide all
+"После практики можно ещё осмотреть обсерваторию или сразу отправиться в главный корпус."
+menu
+"Осмотреть обсерваторию" -> sc07_tour
+"Пойти в главный корпус" -> sc10_alex
+
+scene sc05_after_class_hall
+if tour_route > 0 -> sc12_first_dream
+bg ether_common_room
+hide all
+"И занятие, и дела в главном корпусе позади. До вечера осталось немного свободного времени."
+menu
+"Осмотреть обсерваторию, пока не стемнело" -> sc07_tour
+"Оставить экскурсию на потом и отдохнуть" -> sc12_first_dream
+
 scene sc08_lesson
+set a1_lesson_done = 1
 bg veld_classroom
 hide all
-"К середине дня Вельд зовёт меня на вводное занятие. Он ставит четыре стихийных кристалла вокруг прозрачной сферы; мой туман связывает их, не прибавляя энергии."
+"Вельд находит время для моего вводного занятия. Он ставит четыре стихийных кристалла вокруг прозрачной сферы; мой туман связывает их, не прибавляя энергии."
 show veld neutral
 veld: "Эфир — не пятая стихия, Том. Он соединяет остальные. Элиан Вейр первым понял, что эти связи ослабевают."
 set dean_known = 1
@@ -669,7 +793,7 @@ set self_acceptance = self_acceptance + 1
 bg ether_practice_room
 show veld happy
 "Звон становится ровным. Вельд впервые улыбается без привычной рассеянности."
-goto sc10_alex
+goto sc05_day_plan
 
 scene sc09_weaken
 set practice_style = 2
@@ -677,7 +801,7 @@ set resonance_control = resonance_control + 1
 bg ether_practice_room
 show veld focused
 "Один кристалл тускнеет, второй стабилизируется. Я чувствую цену безопасного, но неполного решения."
-goto sc10_alex
+goto sc05_day_plan
 
 scene sc09_overreach
 set practice_style = 3
@@ -686,12 +810,13 @@ hide all
 "Резонанс срывается. Вельд успевает закрыть кристаллы щитом."
 show veld concerned
 veld: "Научись отпускать, прежде чем сможешь удержать."
-goto sc10_alex
+goto sc05_day_plan
 
 scene sc10_alex
+set a1_hall_done = 1
 bg academy_main_hall
 hide all
-"Закончив занятие, мы с Лирой и Марком отправляемся в главный корпус. В холле староста Игниса Алекс показывает огненный шар. Пламя на миг проседает, но он делает вид, будто ничего не произошло."
+"Мы с Лирой и Марком отправляемся в главный корпус: мне ещё нужно узнать, где получать учебные принадлежности. В холле староста Игниса Алекс показывает огненный шар. Пламя на миг проседает, но он делает вид, будто ничего не произошло."
 hide all
 student: "Алекс, покажи ещё раз!"
 show alex confident
@@ -773,9 +898,10 @@ set self_acceptance = self_acceptance + 1
 bg academy_exit_corridor
 show holt thoughtful
 holt: "Признать риск — первый шаг. Дальше нужны доказательства, не догадки."
-goto sc12_first_dream
+goto sc05_day_plan
 
 scene sc11_ren
+if ren_trace_found == 1 -> sc11_ren_known
 if clue_ren == 0 -> sc11_ren_distant
 set rel_ren = rel_ren + 1
 set ren_trace_found = 1
@@ -785,13 +911,20 @@ bg academy_exit_corridor
 show ren determined
 ren: "Видишь серебряную пыль у печати? Она тянется к центральному корпусу."
 "Его наблюдение становится первой уликой вне Эфира."
-goto sc12_first_dream
+goto sc05_day_plan
+
+scene sc11_ren_known
+bg academy_exit_corridor
+show ren determined
+ren: "След у печати всё ещё тянется к центральному корпусу. И теперь ты тоже заметил сбой. Значит, стоит искать причину там."
+"Мы договариваемся сверить наблюдения позже."
+goto sc05_day_plan
 
 scene sc11_ren_distant
 bg academy_exit_corridor
 show ren nervous
 "Рен не доверяет мне настолько, чтобы показывать следы, но обещает сообщить о следующем сбое."
-goto sc12_first_dream
+goto sc05_day_plan
 
 scene sc11_alex_private
 if rel_alex < 1 -> sc11_alex_refuses
@@ -802,19 +935,19 @@ bg academy_exit_corridor
 show alex sincere
 alex: "Мой огонь слабеет неделями. Я не хочу снова стать никем."
 tom: "Тогда проблема не в нашем факультете. Она в самой академии."
-goto sc12_first_dream
+goto sc05_day_plan
 
 scene sc11_alex_refuses
 bg academy_exit_corridor
 show alex neutral
 "Алекс отказывается разговаривать при свидетелях. Доверие не завоёвывают за один вечер."
-goto sc12_first_dream
+goto sc05_day_plan
 
 scene sc11_leave
 bg ether_observatory_exterior
 hide all
 "Я не задерживаюсь у выхода и отправляюсь обратно в обсерваторию. Ответов пока нет."
-goto sc12_first_dream
+goto sc05_day_plan
 
 scene sc12_first_dream
 hide all
@@ -905,6 +1038,8 @@ set first_bond = 0
 set tour_route = 0
 set lesson_topic = 0
 set practice_style = 0
+set a1_lesson_done = 0
+set a1_hall_done = 0
 set clue_lira = 0
 set clue_mark = 0
 set clue_veld = 0
