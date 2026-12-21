@@ -23,47 +23,85 @@ aboutText="Академия Эфира — нелинейная визуальн
 
 [bg]
 # Вертикальные фоны 10:16, 1080 × 1728.
-academy_dead_park file=assets/backgrounds/academy_dead_park.webp focusx=0.500
-academy_exit_corridor file=assets/backgrounds/academy_exit_corridor.webp focusx=0.500
+academy_dead_park file=assets/backgrounds/academy_dead_park_center.webp focusx=0.500
+academy_dead_park_left file=assets/backgrounds/academy_dead_park_left.webp focusx=0.500
+academy_dead_park_right file=assets/backgrounds/academy_dead_park_right.webp focusx=0.500
+academy_exit_corridor file=assets/backgrounds/academy_exit_corridor_center.webp focusx=0.500
+academy_exit_corridor_left file=assets/backgrounds/academy_exit_corridor_left.webp focusx=0.500
+academy_exit_corridor_right file=assets/backgrounds/academy_exit_corridor_right.webp focusx=0.500
 academy_exterior file=assets/backgrounds/academy_exterior.webp focusx=0.500
-academy_library file=assets/backgrounds/academy_library.webp focusx=0.500
+academy_library file=assets/backgrounds/academy_library_center.webp focusx=0.500
+academy_library_left file=assets/backgrounds/academy_library_left.webp focusx=0.500
+academy_library_right file=assets/backgrounds/academy_library_right.webp focusx=0.500
 academy_main_hall file=assets/backgrounds/academy_main_hall.webp focusx=0.500
 academy_water_canals file=assets/backgrounds/academy_water_canals.webp focusx=0.500
 carriage_to_academy file=assets/backgrounds/carriage_to_academy.webp focusx=0.500
-central_tower_crystal_chamber file=assets/backgrounds/central_tower_crystal_chamber.webp focusx=0.500
-central_tower_service_gate file=assets/backgrounds/central_tower_service_gate.webp focusx=0.500
+central_tower_crystal_chamber file=assets/backgrounds/central_tower_crystal_chamber_center.webp focusx=0.500
+central_tower_crystal_chamber_left file=assets/backgrounds/central_tower_crystal_chamber_left.webp focusx=0.500
+central_tower_crystal_chamber_right file=assets/backgrounds/central_tower_crystal_chamber_right.webp focusx=0.500
+central_tower_service_gate file=assets/backgrounds/central_tower_service_gate_center.webp focusx=0.500
+central_tower_service_gate_left file=assets/backgrounds/central_tower_service_gate_left.webp focusx=0.500
+central_tower_service_gate_right file=assets/backgrounds/central_tower_service_gate_right.webp focusx=0.500
 dean_hidden_passage file=assets/backgrounds/dean_hidden_passage.webp focusx=0.500
 dean_secret_room file=assets/backgrounds/dean_secret_room.webp focusx=0.500
 dream_corridor file=assets/backgrounds/dream_corridor.webp focusx=0.500
-dream_corridor_trap file=assets/backgrounds/dream_corridor_trap.webp focusx=0.500
-ether_common_room file=assets/backgrounds/ether_common_room.webp focusx=0.500
-ether_investigation_room file=assets/backgrounds/ether_investigation_room.webp focusx=0.500
+dream_corridor_trap file=assets/backgrounds/dream_corridor_trap_center.webp focusx=0.500
+dream_corridor_trap_left file=assets/backgrounds/dream_corridor_trap_left.webp focusx=0.500
+dream_corridor_trap_right file=assets/backgrounds/dream_corridor_trap_right.webp focusx=0.500
+ether_common_room file=assets/backgrounds/ether_common_room_center.webp focusx=0.500
+ether_common_room_left file=assets/backgrounds/ether_common_room_left.webp focusx=0.500
+ether_common_room_right file=assets/backgrounds/ether_common_room_right.webp focusx=0.500
+ether_investigation_room file=assets/backgrounds/ether_investigation_room_center.webp focusx=0.500
+ether_investigation_room_left file=assets/backgrounds/ether_investigation_room_left.webp focusx=0.500
+ether_investigation_room_right file=assets/backgrounds/ether_investigation_room_right.webp focusx=0.500
 ether_observatory_exterior file=assets/backgrounds/ether_observatory_exterior.webp focusx=0.500
 ether_practice_room file=assets/backgrounds/ether_practice_room.webp focusx=0.500
-exam_hall file=assets/backgrounds/exam_hall.webp focusx=0.500
-holt_office file=assets/backgrounds/holt_office.webp focusx=0.500
+exam_hall file=assets/backgrounds/exam_hall_center.webp focusx=0.500
+exam_hall_left file=assets/backgrounds/exam_hall_left.webp focusx=0.500
+exam_hall_right file=assets/backgrounds/exam_hall_right.webp focusx=0.500
+holt_office file=assets/backgrounds/holt_office_center.webp focusx=0.500
+holt_office_left file=assets/backgrounds/holt_office_left.webp focusx=0.500
+holt_office_right file=assets/backgrounds/holt_office_right.webp focusx=0.500
 kane_office file=assets/backgrounds/kane_office.webp focusx=0.500
 library_forbidden_door file=assets/backgrounds/library_forbidden_door.webp focusx=0.500
 library_restricted_archive file=assets/backgrounds/library_restricted_archive.webp focusx=0.500
 library_service_staircase file=assets/backgrounds/library_service_staircase.webp focusx=0.500
 locked_stairs_corridor file=assets/backgrounds/locked_stairs_corridor.webp focusx=0.500
+locked_stairs_corridor_closed file=assets/backgrounds/locked_stairs_corridor_closed.webp focusx=0.500
 lucid_dream_training file=assets/backgrounds/lucid_dream_training.webp focusx=0.500
 lyra_dream_room file=assets/backgrounds/lyra_dream_room.webp focusx=0.500
 mark_emotion_room file=assets/backgrounds/mark_emotion_room.webp focusx=0.500
 nika_probability_room file=assets/backgrounds/nika_probability_room.webp focusx=0.500
 tom_room file=assets/backgrounds/tom_room.webp focusx=0.500
-underground_pendulum_chamber file=assets/backgrounds/underground_pendulum_chamber.webp focusx=0.500
+underground_pendulum_chamber file=assets/backgrounds/underground_pendulum_chamber_center.webp focusx=0.500
+underground_pendulum_chamber_left file=assets/backgrounds/underground_pendulum_chamber_left.webp focusx=0.500
+underground_pendulum_chamber_right file=assets/backgrounds/underground_pendulum_chamber_right.webp focusx=0.500
 underground_water_passage file=assets/backgrounds/underground_water_passage.webp focusx=0.500
-veld_classroom file=assets/backgrounds/veld_classroom.webp focusx=0.500
+veld_classroom file=assets/backgrounds/veld_classroom_center.webp focusx=0.500
+veld_classroom_left file=assets/backgrounds/veld_classroom_left.webp focusx=0.500
+veld_classroom_right file=assets/backgrounds/veld_classroom_right.webp focusx=0.500
 act3_tower_service_corridor file=assets/backgrounds/act3_tower_service_corridor.webp focusx=0.500
 act3_tower_rune_lock file=assets/backgrounds/act3_tower_rune_lock.webp focusx=0.500
 act3_tower_final_barrier file=assets/backgrounds/act3_tower_final_barrier.webp focusx=0.500
-act3_elemental_diversion_hall file=assets/backgrounds/act3_elemental_diversion_hall.webp focusx=0.500
+act3_elemental_diversion_hall file=assets/backgrounds/act3_elemental_diversion_hall_center.webp focusx=0.500
+act3_elemental_diversion_hall_left file=assets/backgrounds/act3_elemental_diversion_hall_left.webp focusx=0.500
+act3_elemental_diversion_hall_right file=assets/backgrounds/act3_elemental_diversion_hall_right.webp focusx=0.500
 act3_ending_common file=assets/backgrounds/act3_ending_common.webp focusx=0.500
 act3_ending_spark file=assets/backgrounds/act3_ending_spark.webp focusx=0.500
-act3_ending_guardian file=assets/backgrounds/act3_ending_guardian.webp focusx=0.500
+act3_ending_guardian file=assets/backgrounds/act3_ending_guardian_center.webp focusx=0.500
+act3_ending_guardian_left file=assets/backgrounds/act3_ending_guardian_left.webp focusx=0.500
+act3_ending_guardian_right file=assets/backgrounds/act3_ending_guardian_right.webp focusx=0.500
 act3_ending_quiet file=assets/backgrounds/act3_ending_quiet.webp focusx=0.500
 act3_ending_grey file=assets/backgrounds/act3_ending_grey.webp focusx=0.500
+
+# Постановочные иллюстрации V6
+academy_water_canals_cg file=assets/backgrounds/academy_water_canals_cg.webp focusx=0.500
+central_tower_crystal_chamber_cg file=assets/backgrounds/central_tower_crystal_chamber_cg.webp focusx=0.500
+ether_investigation_room_cg file=assets/backgrounds/ether_investigation_room_cg.webp focusx=0.500
+holt_office_cg file=assets/backgrounds/holt_office_cg.webp focusx=0.500
+mark_emotion_room_cg file=assets/backgrounds/mark_emotion_room_cg.webp focusx=0.500
+nika_probability_room_cg file=assets/backgrounds/nika_probability_room_cg.webp focusx=0.500
+veld_classroom_cg file=assets/backgrounds/veld_classroom_cg.webp focusx=0.500
 
 [char]
 tom name="Том" color=#9B8FCF
@@ -83,71 +121,71 @@ librarian name="Библиотекарь" color=#CCCCCC
 
 
 # Спрайты и индивидуальная привязка к нижней границе экрана.
-alex emotion=angry file=assets/characters/alex/alex_angry.webp pos=center focusx=0.52852 focusy=0.46142 scale=0.91108
-alex emotion=confident file=assets/characters/alex/alex_confident.webp pos=center focusx=0.49816 focusy=0.45366 scale=0.89555
-alex emotion=neutral file=assets/characters/alex/alex_neutral.webp pos=center focusx=0.50184 focusy=0.45945 scale=0.90714
-alex emotion=sincere file=assets/characters/alex/alex_sincere.webp pos=center focusx=0.49494 focusy=0.46008 scale=0.90839
-alex emotion=worried file=assets/characters/alex/alex_worried.webp pos=center focusx=0.50368 focusy=0.45882 scale=0.90588
-elian emotion=calm file=assets/characters/elian/elian_calm.webp pos=center focusx=0.50184 focusy=0.45033 scale=0.88890
-elian emotion=hopeful file=assets/characters/elian/elian_hopeful.webp pos=center focusx=0.50506 focusy=0.45882 scale=0.90588
-elian emotion=pained file=assets/characters/elian/elian_pained.webp pos=center focusx=0.50506 focusy=0.46134 scale=0.91092
-elian emotion=warning file=assets/characters/elian/elian_warning.webp pos=center focusx=0.50046 focusy=0.44747 scale=0.88317
-grey emotion=aggressive file=assets/characters/grey/grey_aggressive.webp pos=center focusx=0.50000 focusy=0.35882 scale=0.70588
-grey emotion=defeated file=assets/characters/grey/grey_defeated.webp pos=center focusx=0.49000 focusy=0.31176 scale=0.61176
-grey emotion=mocking file=assets/characters/grey/grey_mocking.webp pos=center focusx=0.48991 focusy=0.37059 scale=0.72941
-grey emotion=neutral file=assets/characters/grey/grey_neutral.webp pos=center focusx=0.50029 focusy=0.38340 scale=0.75504
-grey emotion=threatening file=assets/characters/grey/grey_threatening.webp pos=center focusx=0.49000 focusy=0.35882 scale=0.70588
-grey emotion=weakened file=assets/characters/grey/grey_weakened.webp pos=center focusx=0.50420 focusy=0.39303 scale=0.77429
-holt emotion=angry file=assets/characters/holt/holt_angry.webp pos=center focusx=0.49930 focusy=0.39034 scale=0.76892
-holt emotion=neutral file=assets/characters/holt/holt_neutral.webp pos=center focusx=0.50039 focusy=0.39484 scale=0.78968
-holt emotion=remorseful file=assets/characters/holt/holt_remorseful.webp pos=center focusx=0.49773 focusy=0.46623 scale=0.92070
-holt emotion=thoughtful file=assets/characters/holt/holt_thoughtful.webp pos=center focusx=0.51751 focusy=0.45748 scale=0.91495
-kane emotion=angry file=assets/characters/kane/kane_angry.webp pos=center focusx=0.53277 focusy=0.35389 scale=0.69601
-kane emotion=defeated file=assets/characters/kane/kane_defeated.webp pos=center focusx=0.50381 focusy=0.45476 scale=0.90952
-kane emotion=neutral file=assets/characters/kane/kane_neutral.webp pos=center focusx=0.50312 focusy=0.38641 scale=0.77282
-kane emotion=persuasive file=assets/characters/kane/kane_persuasive.webp pos=center focusx=0.49166 focusy=0.43698 scale=0.86220
-kane emotion=remorseful file=assets/characters/kane/kane_remorseful.webp pos=center focusx=0.50542 focusy=0.43741 scale=0.86306
-kane emotion=scared file=assets/characters/kane/kane_scared.webp pos=center focusx=0.49958 focusy=0.39676 scale=0.79352
-lira emotion=dream_focus file=assets/characters/lira/lira_dream_focus.webp pos=center focusx=0.45800 focusy=0.35291 scale=0.69405
-lira emotion=happy file=assets/characters/lira/lira_happy.webp pos=center focusx=0.54098 focusy=0.41735 scale=0.82294
-lira emotion=neutral file=assets/characters/lira/lira_neutral.webp pos=center focusx=0.49323 focusy=0.38183 scale=0.75189
-lira emotion=playful file=assets/characters/lira/lira_playful.webp pos=center focusx=0.53738 focusy=0.35069 scale=0.68961
-lira emotion=sad file=assets/characters/lira/lira_sad.webp pos=center focusx=0.49823 focusy=0.39080 scale=0.76984
-lira emotion=scared file=assets/characters/lira/lira_scared.webp pos=center focusx=0.50736 focusy=0.36635 scale=0.72093
-lira emotion=supportive file=assets/characters/lira/lira_supportive.webp pos=center focusx=0.50299 focusy=0.36213 scale=0.71249
-mark emotion=emotion_focus file=assets/characters/mark/mark_emotion_focus.webp pos=center focusx=0.50749 focusy=0.38973 scale=0.76770
-mark emotion=neutral file=assets/characters/mark/mark_neutral.webp pos=center focusx=0.53320 focusy=0.41608 scale=0.82040
-mark emotion=protective_anger file=assets/characters/mark/mark_protective_anger.webp pos=center focusx=0.49349 focusy=0.38973 scale=0.76770
-mark emotion=remorse file=assets/characters/mark/mark_remorse.webp pos=center focusx=0.52865 focusy=0.43806 scale=0.86435
-mark emotion=sarcastic file=assets/characters/mark/mark_sarcastic.webp pos=center focusx=0.51172 focusy=0.45882 scale=0.90588
-mark emotion=serious file=assets/characters/mark/mark_serious.webp pos=center focusx=0.51953 focusy=0.45927 scale=0.90677
-mark emotion=warm_smile file=assets/characters/mark/mark_warm_smile.webp pos=center focusx=0.52441 focusy=0.40591 scale=0.80006
-mark emotion=worry file=assets/characters/mark/mark_worry.webp pos=center focusx=0.52344 focusy=0.38403 scale=0.75630
-mira emotion=alarmed file=assets/characters/mira/mira_alarmed.webp pos=center focusx=0.45718 focusy=0.46134 scale=0.91092
-mira emotion=defiant file=assets/characters/mira/mira_defiant.webp pos=center focusx=0.49902 focusy=0.46209 scale=0.91242
-mira emotion=neutral file=assets/characters/mira/mira_neutral.webp pos=center focusx=0.48343 focusy=0.46008 scale=0.90839
-mira emotion=relieved file=assets/characters/mira/mira_relieved.webp pos=center focusx=0.45764 focusy=0.45882 scale=0.90588
-mira emotion=thoughtful file=assets/characters/mira/mira_thoughtful.webp pos=center focusx=0.47882 focusy=0.46134 scale=0.91092
-nika emotion=hopeful file=assets/characters/nika/nika_hopeful.webp pos=center focusx=0.50322 focusy=0.46166 scale=0.91155
-nika emotion=neutral file=assets/characters/nika/nika_neutral.webp pos=center focusx=0.50276 focusy=0.46261 scale=0.91345
-nika emotion=overwhelmed file=assets/characters/nika/nika_overwhelmed.webp pos=center focusx=0.51197 focusy=0.46229 scale=0.91282
-nika emotion=resolute file=assets/characters/nika/nika_resolute.webp pos=center focusx=0.52026 focusy=0.46102 scale=0.91028
-nika emotion=thoughtful file=assets/characters/nika/nika_thoughtful.webp pos=center focusx=0.52762 focusy=0.46229 scale=0.91282
-ren emotion=alarmed file=assets/characters/ren/ren_alarmed.webp pos=center focusx=0.50000 focusy=0.44635 scale=0.88093
-ren emotion=determined file=assets/characters/ren/ren_determined.webp pos=center focusx=0.51241 focusy=0.45940 scale=0.90703
-ren emotion=grateful file=assets/characters/ren/ren_grateful.webp pos=center focusx=0.49310 focusy=0.46357 scale=0.91537
-ren emotion=nervous file=assets/characters/ren/ren_nervous.webp pos=center focusx=0.48849 focusy=0.46325 scale=0.91473
-ren emotion=neutral file=assets/characters/ren/ren_neutral.webp pos=center focusx=0.50874 focusy=0.46103 scale=0.91029
-veld emotion=concerned file=assets/characters/veld/veld_concerned.webp pos=center focusx=0.50066 focusy=0.38935 scale=0.76693
-veld emotion=fascinated file=assets/characters/veld/veld_fascinated.webp pos=center focusx=0.51500 focusy=0.34976 scale=0.68776
-veld emotion=focused file=assets/characters/veld/veld_focused.webp pos=center focusx=0.48823 focusy=0.42734 scale=0.84291
-veld emotion=fullbody file=assets/characters/veld/veld_fullbody.webp pos=center focusx=0.50000 focusy=0.46128 scale=0.94271
-veld emotion=guilty file=assets/characters/veld/veld_guilty.webp pos=center focusx=0.49575 focusy=0.38824 scale=0.76471
-veld emotion=happy file=assets/characters/veld/veld_happy.webp pos=center focusx=0.51000 focusy=0.36190 scale=0.71203
-veld emotion=neutral file=assets/characters/veld/veld_neutral.webp pos=center focusx=0.49941 focusy=0.39226 scale=0.77275
-veld emotion=reassuring file=assets/characters/veld/veld_reassuring.webp pos=center focusx=0.49971 focusy=0.38989 scale=0.76802
-veld emotion=side file=assets/characters/veld/veld_side.webp pos=center focusx=0.50758 focusy=0.43822 scale=0.86467
-veld emotion=very_serious file=assets/characters/veld/veld_very_serious.webp pos=center focusx=0.49499 focusy=0.40226 scale=0.79275
+alex emotion=angry file=assets/characters/alex/alex_angry.webp pos=center focusx=0.528520 focusy=0.372983 scale=0.745965
+alex emotion=confident file=assets/characters/alex/alex_confident.webp pos=center focusx=0.498158 focusy=0.371615 scale=0.743230
+alex emotion=neutral file=assets/characters/alex/alex_neutral.webp pos=center focusx=0.502302 focusy=0.371358 scale=0.742715
+alex emotion=sincere file=assets/characters/alex/alex_sincere.webp pos=center focusx=0.494936 focusy=0.371872 scale=0.743745
+alex emotion=worried file=assets/characters/alex/alex_worried.webp pos=center focusx=0.503683 focusy=0.370588 scale=0.741176
+elian emotion=calm file=assets/characters/elian/elian_calm.webp pos=center focusx=0.501381 focusy=0.372130 scale=0.744260
+elian emotion=hopeful file=assets/characters/elian/elian_hopeful.webp pos=center focusx=0.504604 focusy=0.371101 scale=0.742202
+elian emotion=pained file=assets/characters/elian/elian_pained.webp pos=center focusx=0.505525 focusy=0.371872 scale=0.743745
+elian emotion=warning file=assets/characters/elian/elian_warning.webp pos=center focusx=0.500921 focusy=0.371101 scale=0.742202
+grey emotion=aggressive file=assets/characters/grey/grey_aggressive.webp pos=center focusx=0.500000 focusy=0.251038 scale=0.502075
+grey emotion=defeated file=assets/characters/grey/grey_defeated.webp pos=center focusx=0.552415 focusy=0.279968 scale=0.559936
+grey emotion=mocking file=assets/characters/grey/grey_mocking.webp pos=center focusx=0.490242 focusy=0.370588 scale=0.741176
+grey emotion=neutral file=assets/characters/grey/grey_neutral.webp pos=center focusx=0.505003 focusy=0.377519 scale=0.755038
+grey emotion=threatening file=assets/characters/grey/grey_threatening.webp pos=center focusx=0.498681 focusy=0.334665 scale=0.669329
+grey emotion=weakened file=assets/characters/grey/grey_weakened.webp pos=center focusx=0.503849 focusy=0.370251 scale=0.741850
+holt emotion=angry file=assets/characters/holt/holt_angry.webp pos=center focusx=0.500000 focusy=0.370588 scale=0.741176
+holt emotion=neutral file=assets/characters/holt/holt_neutral.webp pos=center focusx=0.500386 focusy=0.371811 scale=0.743623
+holt emotion=remorseful file=assets/characters/holt/holt_remorseful.webp pos=center focusx=0.500455 focusy=0.372937 scale=0.745874
+holt emotion=thoughtful file=assets/characters/holt/holt_thoughtful.webp pos=center focusx=0.500921 focusy=0.372130 scale=0.744260
+kane emotion=angry file=assets/characters/kane/kane_angry.webp pos=center focusx=0.532774 focusy=0.370588 scale=0.741176
+kane emotion=defeated file=assets/characters/kane/kane_defeated.webp pos=center focusx=0.503337 focusy=0.371828 scale=0.743657
+kane emotion=neutral file=assets/characters/kane/kane_neutral.webp pos=center focusx=0.502674 focusy=0.373251 scale=0.746501
+kane emotion=persuasive file=assets/characters/kane/kane_persuasive.webp pos=center focusx=0.491660 focusy=0.372006 scale=0.744012
+kane emotion=remorseful file=assets/characters/kane/kane_remorseful.webp pos=center focusx=0.505004 focusy=0.372862 scale=0.745724
+kane emotion=scared file=assets/characters/kane/kane_scared.webp pos=center focusx=0.500000 focusy=0.372006 scale=0.744012
+lira emotion=dream_focus file=assets/characters/lira/lira_dream_focus.webp pos=center focusx=0.414605 focusy=0.350711 scale=0.701423
+lira emotion=happy file=assets/characters/lira/lira_happy.webp pos=center focusx=0.540977 focusy=0.372591 scale=0.745183
+lira emotion=neutral file=assets/characters/lira/lira_neutral.webp pos=center focusx=0.491071 focusy=0.375235 scale=0.750470
+lira emotion=playful file=assets/characters/lira/lira_playful.webp pos=center focusx=0.536206 focusy=0.374167 scale=0.748334
+lira emotion=sad file=assets/characters/lira/lira_sad.webp pos=center focusx=0.496763 focusy=0.375043 scale=0.750087
+lira emotion=scared file=assets/characters/lira/lira_scared.webp pos=center focusx=0.500294 focusy=0.374634 scale=0.749268
+lira emotion=supportive file=assets/characters/lira/lira_supportive.webp pos=center focusx=0.491071 focusy=0.375235 scale=0.750470
+mark emotion=emotion_focus file=assets/characters/mark/mark_emotion_focus.webp pos=center focusx=0.508138 focusy=0.372042 scale=0.744083
+mark emotion=neutral file=assets/characters/mark/mark_neutral.webp pos=center focusx=0.533203 focusy=0.371313 scale=0.742627
+mark emotion=protective_anger file=assets/characters/mark/mark_protective_anger.webp pos=center focusx=0.493164 focusy=0.345069 scale=0.690139
+mark emotion=remorse file=assets/characters/mark/mark_remorse.webp pos=center focusx=0.528646 focusy=0.372772 scale=0.745545
+mark emotion=sarcastic file=assets/characters/mark/mark_sarcastic.webp pos=center focusx=0.511719 focusy=0.370588 scale=0.741176
+mark emotion=serious file=assets/characters/mark/mark_serious.webp pos=center focusx=0.519531 focusy=0.372407 scale=0.744813
+mark emotion=warm_smile file=assets/characters/mark/mark_warm_smile.webp pos=center focusx=0.524414 focusy=0.370588 scale=0.741176
+mark emotion=worry file=assets/characters/mark/mark_worry.webp pos=center focusx=0.523438 focusy=0.370588 scale=0.741176
+mira emotion=alarmed file=assets/characters/mira/mira_alarmed.webp pos=center focusx=0.457643 focusy=0.372647 scale=0.745294
+mira emotion=defiant file=assets/characters/mira/mira_defiant.webp pos=center focusx=0.499023 focusy=0.373261 scale=0.746523
+mira emotion=neutral file=assets/characters/mira/mira_neutral.webp pos=center focusx=0.482965 focusy=0.371872 scale=0.743745
+mira emotion=relieved file=assets/characters/mira/mira_relieved.webp pos=center focusx=0.457643 focusy=0.370844 scale=0.741689
+mira emotion=thoughtful file=assets/characters/mira/mira_thoughtful.webp pos=center focusx=0.478361 focusy=0.372647 scale=0.745294
+nika emotion=hopeful file=assets/characters/nika/nika_hopeful.webp pos=center focusx=0.503223 focusy=0.373425 scale=0.746850
+nika emotion=neutral file=assets/characters/nika/nika_neutral.webp pos=center focusx=0.502302 focusy=0.373685 scale=0.747370
+nika emotion=overwhelmed file=assets/characters/nika/nika_overwhelmed.webp pos=center focusx=0.511971 focusy=0.373425 scale=0.746850
+nika emotion=resolute file=assets/characters/nika/nika_resolute.webp pos=center focusx=0.520258 focusy=0.372388 scale=0.744777
+nika emotion=thoughtful file=assets/characters/nika/nika_thoughtful.webp pos=center focusx=0.527624 focusy=0.373685 scale=0.747370
+ren emotion=alarmed file=assets/characters/ren/ren_alarmed.webp pos=center focusx=0.500000 focusy=0.374997 scale=0.749994
+ren emotion=determined file=assets/characters/ren/ren_determined.webp pos=center focusx=0.512408 focusy=0.371874 scale=0.743748
+ren emotion=grateful file=assets/characters/ren/ren_grateful.webp pos=center focusx=0.501840 focusy=0.373429 scale=0.746858
+ren emotion=nervous file=assets/characters/ren/ren_nervous.webp pos=center focusx=0.494020 focusy=0.373167 scale=0.746334
+ren emotion=neutral file=assets/characters/ren/ren_neutral.webp pos=center focusx=0.508740 focusy=0.372391 scale=0.744782
+veld emotion=concerned file=assets/characters/veld/veld_concerned.webp pos=center focusx=0.500657 focusy=0.372391 scale=0.744781
+veld emotion=fascinated file=assets/characters/veld/veld_fascinated.webp pos=center focusx=0.576408 focusy=0.308304 scale=0.616609
+veld emotion=focused file=assets/characters/veld/veld_focused.webp pos=center focusx=0.500382 focusy=0.370897 scale=0.741795
+veld emotion=fullbody file=assets/characters/veld/veld_fullbody.webp pos=center focusx=0.500000 focusy=0.461280 scale=0.942710
+veld emotion=guilty file=assets/characters/veld/veld_guilty.webp pos=center focusx=0.496076 focusy=0.353546 scale=0.707093
+veld emotion=happy file=assets/characters/veld/veld_happy.webp pos=center focusx=0.556282 focusy=0.324754 scale=0.649508
+veld emotion=neutral file=assets/characters/veld/veld_neutral.webp pos=center focusx=0.508779 focusy=0.373389 scale=0.746777
+veld emotion=reassuring file=assets/characters/veld/veld_reassuring.webp pos=center focusx=0.499706 focusy=0.372600 scale=0.745200
+veld emotion=side file=assets/characters/veld/veld_side.webp pos=center focusx=0.507130 focusy=0.373251 scale=0.746501
+veld emotion=very_serious file=assets/characters/veld/veld_very_serious.webp pos=center focusx=0.491221 focusy=0.371828 scale=0.743655
 
 [var]
 # Отношения и доверие
@@ -214,6 +252,14 @@ probability_map_found = 0
 kane_suspicion = 0
 alex_incident = 0
 alex_spoke = 0
+old_bond = 0
+old_tour = 0
+old_first = 0
+archive_way = 0
+old_archive = 0
+team_way = 0
+old_team = 0
+old_plan = 0
 echo1_used = 0
 echo2_used = 0
 echo3_used = 0
@@ -305,7 +351,7 @@ bg carriage_to_academy
 hide all
 "Утром дилижанс поднимается к академии «Кристалл Стихий». За окном четыре башни обступают центральный шпиль. В руках у меня чёрный конверт с печатью пустого круга — приглашение на испытание. Все здесь владеют стихиями, а я не могу зажечь даже искру."
 "Напротив сидит худой веснушчатый первокурсник, который без конца теребит рукав."
-show ren nervous
+show ren nervous pos=center focusx=0.494020 focusy=0.373167 scale=0.746334
 ren: "Я Рен. Ты тоже на испытание?"
 menu
 "Признаться, что мне тоже страшно" -> sc01_support
@@ -318,13 +364,13 @@ set clue_ren = 1
 bg carriage_to_academy
 hide all
 tom: "Я тоже боюсь провалиться. Только заранее сдаваться не хочу."
-show ren grateful
+show ren grateful pos=center focusx=0.501840 focusy=0.373429 scale=0.746858
 ren: "У меня рядом с защитными печатями всё гаснет. Значит, я не один такой."
 goto sc01_arrival_choice
 
 scene sc01_joke
 bg carriage_to_academy
-show ren grateful
+show ren grateful pos=center focusx=0.501840 focusy=0.373429 scale=0.746858
 tom: "Если нас выгонят, откроем магическую школу для белок."
 "Рен усмехается, но снова стискивает ремень сумки. Мы ещё чужие друг другу."
 goto sc01_arrival_direct
@@ -333,7 +379,7 @@ scene sc01_ask_ren
 set clue_ren = 1
 set rel_ren = rel_ren + 1
 bg carriage_to_academy
-show ren nervous
+show ren nervous pos=center focusx=0.494020 focusy=0.373167 scale=0.746334
 ren: "Я прохожу мимо печатей — и они отключаются. Все думают, будто я нарочно."
 tom: "Похоже, нам обоим придётся доказать, что мы не ошибка."
 goto sc01_arrival_choice
@@ -350,7 +396,8 @@ scene sc01_ren_trace
 set ren_trace_found = 1
 set rel_ren = rel_ren + 1
 bg academy_exit_corridor
-show ren nervous
+bg academy_exit_corridor_right
+show ren nervous pos=right focusx=0.559595 focusy=0.373167 scale=0.746334
 ren: "Видишь серебряную пыль у печати? Она тянется к центральному корпусу. Раньше я думал, что это из-за меня."
 "Я запоминаю след. Нужно успеть на испытание."
 goto sc02_test
@@ -365,9 +412,11 @@ scene sc02_test
 hide all
 bg exam_hall
 "После регистрации начинается испытание. Кандидаты по очереди зажигают пламя. Когда наступает моя очередь, вместо искры появляется туман: он связывает чужие огни серебряными нитями. Все вспыхивают разом, центральный кристалл на миг темнеет."
-show holt thoughtful
+bg exam_hall_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 holt: "Остановитесь. Что вы только что сделали?"
-show veld fascinated
+bg exam_hall_right
+show veld reassuring pos=right focusx=0.572561 focusy=0.372600 scale=0.745200
 veld: "Это не провал. Это резонанс."
 menu
 "Честно сказать, что я не управлял эффектом" -> sc02_honest
@@ -381,13 +430,15 @@ set self_acceptance = self_acceptance + 1
 bg exam_hall
 hide all
 tom: "Я не управлял этим. Даже не понял, что сделал. Но готов разобраться."
-show holt neutral
+bg exam_hall_left
+show holt neutral pos=left focusx=0.402499 focusy=0.371811 scale=0.743623
 holt: "Честный ответ. Не самый спокойный, зато полезный."
 goto sc02_wait
 
 scene sc02_lie
 bg exam_hall
-show holt angry
+bg exam_hall_left
+show holt angry pos=left focusx=0.379946 focusy=0.370588 scale=0.741176
 "Я пытаюсь убедить директора, что это случайная ошибка."
 holt: "Отговорки не делают нестабильную магию безопаснее."
 "Вельд смотрит на серебряные нити. Его молчание тревожит сильнее замечания директора."
@@ -398,7 +449,8 @@ set resonance_control = resonance_control + 1
 bg exam_hall
 hide all
 "Я пробую снова: улавливаю ритм чужих заклинаний. Пламя гаснет и вновь загорается — на секунду поток подчиняется мне."
-show veld focused
+bg exam_hall_right
+show veld focused pos=right focusx=0.563115 focusy=0.370897 scale=0.741795
 veld: "Ты перенаправляешь энергию, не создавая её. Запомни это."
 goto sc02_wait
 
@@ -416,16 +468,18 @@ scene sc02_ren_trace
 set ren_trace_found = 1
 set rel_ren = rel_ren + 1
 bg academy_exit_corridor
-show ren nervous
+bg academy_exit_corridor_right
+show ren nervous pos=right focusx=0.559595 focusy=0.373167 scale=0.746334
 ren: "Смотри, у печати серебряная пыль. Она тянется к центральному корпусу, а не ко мне."
 "Запоминаю след и возвращаюсь ждать решения преподавателей."
 goto sc03_council
 
 scene sc03_council
-bg holt_office
 hide all
+bg holt_office_cg
 "После испытания преподаватели обсуждают результаты; к полудню меня вызывают в кабинет Холта, где уже находится Вельд. За окнами видны башни Игниса, Аквы, Терры и Вента, а пятого факультета на гербе нет."
-show holt neutral
+bg holt_office_left
+show holt neutral pos=left focusx=0.402499 focusy=0.371811 scale=0.743623
 holt: "Мы решили зачислить тебя на Эфир. Там изучают способности, которые не укладываются в привычную систему."
 menu
 "Согласиться, но потребовать объяснений" -> sc03_accept
@@ -437,7 +491,8 @@ set trust_holt = trust_holt + 1
 bg holt_office
 hide all
 tom: "Я пойду, но не хочу снова быть просто странным исключением."
-show veld reassuring
+bg holt_office_right
+show veld reassuring pos=right focusx=0.572561 focusy=0.372600 scale=0.745200
 veld: "Тогда будем разбираться вместе. Сначала покажу тебе факультет, а потом поговорим о твоей магии."
 goto sc04_envelope
 
@@ -445,7 +500,8 @@ scene sc03_refuse
 bg holt_office
 hide all
 tom: "А если я не хочу быть экспериментом?"
-show veld reassuring
+bg holt_office_right
+show veld reassuring pos=right focusx=0.572561 focusy=0.372600 scale=0.745200
 veld: "Мы не собираемся превращать тебя в эксперимент. Приходи на Эфир и задавай вопросы, даже если они неудобны."
 goto sc04_envelope
 
@@ -455,7 +511,8 @@ bg holt_office
 hide all
 "На записи я вижу, как энергия остальных студентов уходит к центральному кристаллу. Вельд неожиданно закрывает протокол."
 tom: "Почему поток идёт не ко мне?"
-show veld focused
+bg holt_office_right
+show veld focused pos=right focusx=0.563115 focusy=0.370897 scale=0.741795
 veld: "Вот что нам предстоит выяснить."
 goto sc04_envelope
 
@@ -463,7 +520,8 @@ scene sc04_envelope
 bg holt_office
 hide all
 "Холт возвращает мне чёрный конверт. Теперь в нём пропуск в обсерваторию и записка: «Не будите то, что спит под академией»."
-show holt neutral
+bg holt_office_left
+show holt neutral pos=left focusx=0.402499 focusy=0.371811 scale=0.743623
 holt: "Это предупреждение, а не загадка для развлечения."
 menu
 "Спросить, почему Эфир изолирован" -> sc04_isolation
@@ -474,7 +532,8 @@ scene sc04_isolation
 set trust_holt = trust_holt + 1
 set holt_question = 1
 bg holt_office
-show holt remorseful
+bg holt_office_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Когда-то я называл изоляцию осторожностью. Теперь уже не уверен, что это не был страх."
 goto sc05_observatory
 
@@ -482,7 +541,8 @@ scene sc04_note
 set clue_dean = 1
 set dean_known = 1
 bg holt_office
-show holt thoughtful
+bg holt_office_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 holt: "Записка осталась от Элиана Вейра, декана Эфира. Он пропал год назад."
 "На обороте вижу инициалы Э. В. и след серебристой пыли."
 goto sc05_observatory
@@ -490,7 +550,8 @@ goto sc05_observatory
 scene sc04_silent
 set clue_holt = 1
 bg holt_office
-show holt thoughtful
+bg holt_office_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 "Я замечаю ожог в форме кольца на запястье Холта. Директор торопливо прячет руку."
 goto sc05_observatory
 
@@ -521,7 +582,8 @@ hide all
 "Вельд ведёт меня через старый парк к обсерватории с потрескавшимся куполом. Здесь, вдали от главного корпуса, и находится Эфир."
 bg ether_common_room
 "Внутри тепло: горит камин, на стенах звёздные карты, а рядом с диваном стоит маятник с треснувшим циферблатом."
-show veld reassuring
+bg ether_common_room_right
+show veld reassuring pos=right focusx=0.572561 focusy=0.372600 scale=0.745200
 veld: "Добро пожаловать в Эфир. Дом старый, но своих не предаёт."
 if echo1_used == 1 -> sc05_echo
 goto sc06_roommates
@@ -534,36 +596,65 @@ set self_acceptance = self_acceptance + 1
 goto sc06_roommates
 
 scene sc06_roommates
-bg ether_common_room
-show lira playful
+bg ether_common_room_left
+show lira playful pos=left focusx=0.458175 focusy=0.374167 scale=0.748334
 "Вельд оставляет меня знакомиться с учениками. Лира сидит на подлокотнике дивана, Марк чинит лампу, Ника ловит чашку за миг до падения."
 lira: "Я работаю со снами. Марк — с эмоциями, Ника — с вероятностями. А ты кто?"
 tom: "Пока не знаю."
-show nika neutral
+bg ether_common_room_right
+show nika neutral pos=right focusx=0.567891 focusy=0.373685 scale=0.747370
 nika: "Не знать — тоже один из вариантов."
 if echo1_used == 1 -> sc06_echo_choice
 goto sc06_first_choice
 
 scene sc06_echo_choice
-bg ether_common_room
-show lira playful
+bg ether_common_room_left
+show lira playful pos=left focusx=0.458175 focusy=0.374167 scale=0.748334
 "Я уже слышал эти слова. Могу подойти иначе: они не помнят прежнего разговора."
 goto sc06_first_choice
 
 scene sc06_first_choice
-bg ether_common_room
-show lira playful
+bg ether_common_room_left
+show lira playful pos=left focusx=0.458175 focusy=0.374167 scale=0.748334
+if old_bond == 1 -> sc06_first_choice_skip1
+if old_bond == 2 -> sc06_first_choice_skip2
+if old_bond == 3 -> sc06_first_choice_skip3
+if old_bond == 4 -> sc06_first_choice_skip4
 menu
 "Принять помощь Лиры и спросить о снах" -> sc06_lira
 "Помочь Марку и расспросить об эмоциях" -> sc06_mark
 "Поговорить с Никой о вероятностях" -> sc06_nika
 "Осмотреть комнату и старый пол" -> sc06_room
 
+scene sc06_first_choice_skip1
+menu
+"Помочь Марку и расспросить об эмоциях" -> sc06_mark
+"Поговорить с Никой о вероятностях" -> sc06_nika
+"Осмотреть комнату и старый пол" -> sc06_room
+
+scene sc06_first_choice_skip2
+menu
+"Принять помощь Лиры и спросить о снах" -> sc06_lira
+"Поговорить с Никой о вероятностях" -> sc06_nika
+"Осмотреть комнату и старый пол" -> sc06_room
+
+scene sc06_first_choice_skip3
+menu
+"Принять помощь Лиры и спросить о снах" -> sc06_lira
+"Помочь Марку и расспросить об эмоциях" -> sc06_mark
+"Осмотреть комнату и старый пол" -> sc06_room
+
+scene sc06_first_choice_skip4
+menu
+"Принять помощь Лиры и спросить о снах" -> sc06_lira
+"Помочь Марку и расспросить об эмоциях" -> sc06_mark
+"Поговорить с Никой о вероятностях" -> sc06_nika
+
 scene sc06_lira
 set first_bond = 1
 set rel_lira = rel_lira + 1
-bg ether_common_room
-show lira supportive
+bg ether_common_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Хочешь узнать, как работают сны? У нас есть правило: чужую дверь открывают только с разрешения. Даже во сне."
 "С ней легко разговаривать: впервые меня слушают без насмешки."
 goto sc06_lira_plan
@@ -571,8 +662,8 @@ goto sc06_lira_plan
 scene sc06_mark
 set first_bond = 2
 set rel_mark = rel_mark + 1
-bg ether_common_room
-show mark serious
+bg ether_common_room_right
+show mark serious pos=right focusx=0.552439 focusy=0.372407 scale=0.744813
 mark: "Я могу чувствовать чужой страх, но помогать — не значит забирать его без спроса. Запомни."
 "Я держу лампу, пока он осторожно соединяет провод."
 goto sc06_mark_plan
@@ -580,8 +671,8 @@ goto sc06_mark_plan
 scene sc06_nika
 set first_bond = 3
 set rel_nika = rel_nika + 1
-bg ether_common_room
-show nika overwhelmed
+bg ether_common_room_right
+show nika overwhelmed pos=right focusx=0.577606 focusy=0.373425 scale=0.746850
 nika: "С чашкой всё просто: я увидела несколько исходов. Но выбирать между ними всё равно приходится самой."
 "Её рука всё ещё дрожит после пойманной чашки."
 goto sc06_nika_plan
@@ -598,48 +689,105 @@ goto sc06_room_plan
 scene sc06_lira_plan
 bg ether_common_room
 hide all
+if echo1_used == 1 -> sc06_replan
 menu
 "Пойти с Лирой в зал снов" -> sc07_lira
 "Осмотреть другую часть обсерватории" -> sc07_tour
-"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
-"Сначала пойти в главный корпус" -> sc10_alex
+"Сначала разобраться с резонансом у Вельда" -> sc06_start_class
+"Сначала пойти в главный корпус" -> sc06_start_hall
 
 scene sc06_mark_plan
 bg ether_common_room
 hide all
+if echo1_used == 1 -> sc06_replan
 menu
 "Продолжить разговор с Марком в комнате практики" -> sc07_mark
 "Осмотреть другую часть обсерватории" -> sc07_tour
-"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
-"Сначала пойти в главный корпус" -> sc10_alex
+"Сначала разобраться с резонансом у Вельда" -> sc06_start_class
+"Сначала пойти в главный корпус" -> sc06_start_hall
 
 scene sc06_nika_plan
 bg ether_common_room
 hide all
+if echo1_used == 1 -> sc06_replan
 menu
 "Посмотреть карту вероятностей Ники" -> sc07_nika
 "Осмотреть другую часть обсерватории" -> sc07_tour
-"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
-"Сначала пойти в главный корпус" -> sc10_alex
+"Сначала разобраться с резонансом у Вельда" -> sc06_start_class
+"Сначала пойти в главный корпус" -> sc06_start_hall
 
 scene sc06_room_plan
 bg ether_common_room
 hide all
+if echo1_used == 1 -> sc06_replan
 menu
 "Проверить лестницу и старую печать" -> sc07_stairs
 "Осмотреть другую часть обсерватории" -> sc07_tour
-"Сначала разобраться с резонансом у Вельда" -> sc08_lesson
-"Сначала пойти в главный корпус" -> sc10_alex
+"Сначала разобраться с резонансом у Вельда" -> sc06_start_class
+"Сначала пойти в главный корпус" -> sc06_start_hall
+
+scene sc06_start_class
+set old_first = 2
+goto sc08_lesson
+
+scene sc06_start_hall
+set old_first = 3
+goto sc10_alex
+
+scene sc06_replan
+if old_first == 0 -> sc06_skip_tour
+if old_first == 2 -> sc06_skip_class
+menu
+"Начать с экскурсии" -> sc07_tour
+"Начать с занятия" -> sc08_lesson
+
+scene sc06_skip_tour
+menu
+"Начать с занятия" -> sc08_lesson
+"Начать с главного корпуса" -> sc10_alex
+
+scene sc06_skip_class
+menu
+"Начать с экскурсии" -> sc07_tour
+"Начать с главного корпуса" -> sc10_alex
 
 scene sc07_tour
-bg locked_stairs_corridor
+bg locked_stairs_corridor_closed
 hide all
 "У меня есть время осмотреть обсерваторию. За книжными полками — коридор с запертой дверью; по словам Ники, в разных вариантах будущего он ведёт в разные места."
+if old_tour == 1 -> sc07_tour_skip1
+if old_tour == 2 -> sc07_tour_skip2
+if old_tour == 3 -> sc07_tour_skip3
+if old_tour == 4 -> sc07_tour_skip4
 menu
 "Пойти с Лирой в зал снов" -> sc07_lira
 "Зайти к Марку на практику эмоций" -> sc07_mark
 "Посмотреть карту вероятностей Ники" -> sc07_nika
 "Проверить запертую дверь и лестницу" -> sc07_stairs
+
+scene sc07_tour_skip1
+menu
+"Зайти к Марку на практику эмоций" -> sc07_mark
+"Посмотреть карту вероятностей Ники" -> sc07_nika
+"Проверить запертую дверь и лестницу" -> sc07_stairs
+
+scene sc07_tour_skip2
+menu
+"Пойти с Лирой в зал снов" -> sc07_lira
+"Посмотреть карту вероятностей Ники" -> sc07_nika
+"Проверить запертую дверь и лестницу" -> sc07_stairs
+
+scene sc07_tour_skip3
+menu
+"Пойти с Лирой в зал снов" -> sc07_lira
+"Зайти к Марку на практику эмоций" -> sc07_mark
+"Проверить запертую дверь и лестницу" -> sc07_stairs
+
+scene sc07_tour_skip4
+menu
+"Пойти с Лирой в зал снов" -> sc07_lira
+"Зайти к Марку на практику эмоций" -> sc07_mark
+"Посмотреть карту вероятностей Ники" -> sc07_nika
 
 scene sc07_lira
 set tour_route = 1
@@ -647,7 +795,7 @@ set rel_lira = rel_lira + 1
 set clue_lira = 1
 bg lyra_dream_room
 "Лира приглашает меня в зал снов и объясняет, как устроена её магия."
-show lira dream_focus
+show lira dream_focus pos=center focusx=0.414605 focusy=0.350711 scale=0.701423
 lira: "Сон показывает решение, но никого не заставляет его принять."
 "За одной дверью слышен детский смех; Лира поспешно отступает."
 goto sc05_day_plan
@@ -656,9 +804,11 @@ scene sc07_mark
 set tour_route = 2
 set rel_mark = rel_mark + 1
 set clue_mark = 1
-bg mark_emotion_room
+hide all
+bg mark_emotion_room_cg
 "В комнате практики Марк объясняет, почему осторожен с чужими чувствами."
-show mark remorse
+bg mark_emotion_room
+show mark remorse pos=center focusx=0.528646 focusy=0.372772 scale=0.745545
 mark: "Два года назад я перенёс свой страх другому человеку. Я больше так не поступлю."
 "Его сдержанность впервые кажется не холодностью, а осторожностью."
 goto sc05_day_plan
@@ -668,9 +818,11 @@ set tour_route = 3
 set rel_nika = rel_nika + 1
 set probability_map_found = 1
 set basement_trace = 1
-bg nika_probability_room
+hide all
+bg nika_probability_room_cg
 "Ника показывает свою карту."
-show nika thoughtful
+bg nika_probability_room
+show nika thoughtful pos=center focusx=0.527624 focusy=0.373685 scale=0.747370
 nika: "Смотри. Коридор раздваивается на бумаге, хотя в доме он один. Кто-то обрезал остальные пути."
 goto sc05_day_plan
 
@@ -679,9 +831,11 @@ set tour_route = 4
 set stairs_found = 1
 set basement_trace = 1
 set clue_dean = 1
-bg locked_stairs_corridor
+bg locked_stairs_corridor_closed
 hide all
-"Проверяю дверь: за ней лестница к запертому подземному помещению. На ступени лежит ткань с прежним гербом Эфира."
+"Осматриваю старый замок. К моему удивлению, он не заперт."
+bg locked_stairs_corridor
+"Открываю дверь: за ней лестница к запертому подземному помещению. На ступени лежит ткань с прежним гербом Эфира."
 goto sc05_day_plan
 
 # План первого дня: экскурсия необязательна, занятие и встреча в холле обязательны.
@@ -730,10 +884,11 @@ menu
 
 scene sc08_lesson
 set a1_lesson_done = 1
-bg veld_classroom
 hide all
+bg veld_classroom_cg
 "Вельд находит время для моего вводного занятия. Он ставит четыре стихийных кристалла вокруг прозрачной сферы; мой туман связывает их, не прибавляя энергии."
-show veld neutral
+bg veld_classroom_left
+show veld neutral pos=right focusx=0.611037 focusy=0.373389 scale=0.746777
 veld: "Эфир — не пятая стихия, Том. Он соединяет остальные. Элиан Вейр первым понял, что эти связи ослабевают."
 set dean_known = 1
 menu
@@ -745,24 +900,24 @@ menu
 scene sc08_dean
 set clue_dean = 1
 set lesson_topic = 1
-bg veld_classroom
-show veld concerned
+bg veld_classroom_left
+show veld concerned pos=right focusx=0.597277 focusy=0.372391 scale=0.744781
 veld: "В отчёте написано, что Элиан уехал. Но его вещи остались. Я не поверил ни одной строке."
 goto sc09_practice
 
 scene sc08_power
 set lesson_topic = 2
 set resonance_control = resonance_control + 1
-bg veld_classroom
-show veld focused
+bg veld_classroom_right
+show veld focused pos=right focusx=0.563115 focusy=0.370897 scale=0.741795
 veld: "Ты не можешь создать силу. Можешь только направить чужую — и заплатить за перегрузку."
 goto sc09_practice
 
 scene sc08_note
 set lesson_topic = 3
 set clue_veld = 1
-bg veld_classroom
-show veld very_serious
+bg veld_classroom_right
+show veld very_serious pos=right focusx=0.547116 focusy=0.371828 scale=0.743655
 veld: "Контур Баланса должен распределять потоки. Если замкнуть его неверно, он станет насосом."
 goto sc09_practice
 
@@ -770,8 +925,8 @@ scene sc08_veld
 set lesson_topic = 4
 set clue_veld = 1
 set trust_veld = trust_veld + 1
-bg veld_classroom
-show veld guilty
+bg veld_classroom_left
+show veld guilty pos=right focusx=0.600948 focusy=0.353546 scale=0.707093
 veld: "Я участвовал в прежнем исследовании. Остался здесь, потому что однажды уже промолчал."
 goto sc09_practice
 
@@ -779,7 +934,7 @@ scene sc09_practice
 bg ether_practice_room
 hide all
 "После объяснений Вельд предлагает попробовать резонанс на практике и ведёт меня в тренировочную комнату. Два кристалла звенят на разных частотах, будто натянутые струны."
-show veld focused
+show veld focused pos=center focusx=0.500382 focusy=0.370897 scale=0.741795
 veld: "Не заставляй их подчиняться. Найди способ согласовать."
 menu
 "Мягко синхронизировать оба потока" -> sc09_sync
@@ -791,7 +946,7 @@ set practice_style = 1
 set resonance_control = resonance_control + 1
 set self_acceptance = self_acceptance + 1
 bg ether_practice_room
-show veld happy
+show veld happy pos=center focusx=0.556282 focusy=0.324754 scale=0.649508
 "Звон становится ровным. Вельд впервые улыбается без привычной рассеянности."
 goto sc05_day_plan
 
@@ -799,7 +954,7 @@ scene sc09_weaken
 set practice_style = 2
 set resonance_control = resonance_control + 1
 bg ether_practice_room
-show veld focused
+show veld focused pos=center focusx=0.500382 focusy=0.370897 scale=0.741795
 "Один кристалл тускнеет, второй стабилизируется. Я чувствую цену безопасного, но неполного решения."
 goto sc05_day_plan
 
@@ -808,7 +963,7 @@ set practice_style = 3
 bg ether_practice_room
 hide all
 "Резонанс срывается. Вельд успевает закрыть кристаллы щитом."
-show veld concerned
+show veld concerned pos=center focusx=0.500657 focusy=0.372391 scale=0.744781
 veld: "Научись отпускать, прежде чем сможешь удержать."
 goto sc05_day_plan
 
@@ -819,7 +974,7 @@ hide all
 "Мы с Лирой и Марком отправляемся в главный корпус: мне ещё нужно узнать, где получать учебные принадлежности. В холле староста Игниса Алекс показывает огненный шар. Пламя на миг проседает, но он делает вид, будто ничего не произошло."
 hide all
 student: "Алекс, покажи ещё раз!"
-show alex confident
+show alex confident pos=center focusx=0.498158 focusy=0.371615 scale=0.743230
 alex: "Эфир? Слышал, вы даже искру зажечь не можете."
 "Лира напрягается; Марк жестом предлагает не ввязываться в спор."
 menu
@@ -834,13 +989,13 @@ set alex_spoke = 1
 bg academy_main_hall
 hide all
 tom: "Я хотя бы не скрываю, когда магия идёт не так."
-show alex confident
+show alex confident pos=center focusx=0.498158 focusy=0.371615 scale=0.743230
 alex: "Следи лучше за своей."
 goto sc11_aftermath
 
 scene sc10_ignore
 bg academy_main_hall
-show alex confident
+show alex confident pos=center focusx=0.498158 focusy=0.371615 scale=0.743230
 "Я прохожу мимо. За спиной слышится ещё один короткий треск огня."
 goto sc11_aftermath
 
@@ -850,7 +1005,7 @@ set alex_spoke = 1
 bg academy_main_hall
 hide all
 "Я срываю огненный шар; гаснут светильники, и несколько студентов отступают."
-show alex angry
+show alex angry pos=center focusx=0.528520 focusy=0.372983 scale=0.745965
 alex: "Это была шутка! Ты что творишь?"
 goto sc11_aftermath
 
@@ -860,32 +1015,36 @@ set clue_kane = 1
 set alex_spoke = 1
 bg academy_main_hall
 "Я говорю тише, чтобы окружающие не слышали вопроса о его огне."
-show alex worried
+show alex worried pos=center focusx=0.503683 focusy=0.370588 scale=0.741176
 alex: "Да, огонь слабеет. Но если узнают, меня перестанут считать лучшим. Ни слова другим."
 goto sc11_aftermath
 
 scene sc11_aftermath
 bg academy_exit_corridor
-show holt neutral
+bg academy_exit_corridor_left
+show holt neutral pos=left focusx=0.402499 focusy=0.371811 scale=0.743623
 "Разговор с Алексом заканчивается, и я направляюсь к выходу. В коридоре меня останавливает Холт: он тоже видел сбой."
 if alex_incident == 1 -> sc11_holt_strict
 goto sc11_holt_calm
 
 scene sc11_holt_strict
 bg academy_exit_corridor
-show holt angry
+bg academy_exit_corridor_left
+show holt angry pos=left focusx=0.379946 focusy=0.370588 scale=0.741176
 holt: "Гнев делает чужую магию твоим оружием. Ты должен научиться отвечать за последствия."
 goto sc11_choices
 
 scene sc11_holt_calm
 bg academy_exit_corridor
-show holt thoughtful
+bg academy_exit_corridor_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 holt: "Ты заметил опасность, которую другие предпочли не видеть. Что намерен делать?"
 goto sc11_choices
 
 scene sc11_choices
 bg academy_exit_corridor
-show holt thoughtful
+bg academy_exit_corridor_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 menu
 "Признать ошибку или обратиться к Холту честно" -> sc11_admit
 "Сверить странные сбои с рассказом Рена" -> sc11_ren
@@ -896,7 +1055,8 @@ scene sc11_admit
 set trust_holt = trust_holt + 1
 set self_acceptance = self_acceptance + 1
 bg academy_exit_corridor
-show holt thoughtful
+bg academy_exit_corridor_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 holt: "Признать риск — первый шаг. Дальше нужны доказательства, не догадки."
 goto sc05_day_plan
 
@@ -908,21 +1068,24 @@ set ren_trace_found = 1
 set clue_ren = 1
 bg academy_exit_corridor
 "Попрощавшись с Холтом, я нахожу Рена у защитной печати."
-show ren determined
+bg academy_exit_corridor_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "Видишь серебряную пыль у печати? Она тянется к центральному корпусу."
 "Его наблюдение становится первой уликой вне Эфира."
 goto sc05_day_plan
 
 scene sc11_ren_known
 bg academy_exit_corridor
-show ren determined
+bg academy_exit_corridor_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "След у печати всё ещё тянется к центральному корпусу. И теперь ты тоже заметил сбой. Значит, стоит искать причину там."
 "Мы договариваемся сверить наблюдения позже."
 goto sc05_day_plan
 
 scene sc11_ren_distant
 bg academy_exit_corridor
-show ren nervous
+bg academy_exit_corridor_right
+show ren nervous pos=right focusx=0.559595 focusy=0.373167 scale=0.746334
 "Рен не доверяет мне настолько, чтобы показывать следы, но обещает сообщить о следующем сбое."
 goto sc05_day_plan
 
@@ -932,14 +1095,16 @@ set rel_alex = rel_alex + 1
 set clue_kane = 1
 bg academy_exit_corridor
 "Я дожидаюсь, пока Алекс останется без своих слушателей, и возвращаюсь к разговору об огне."
-show alex sincere
+bg academy_exit_corridor_left
+show alex sincere pos=left focusx=0.429026 focusy=0.371872 scale=0.743745
 alex: "Мой огонь слабеет неделями. Я не хочу снова стать никем."
 tom: "Тогда проблема не в нашем факультете. Она в самой академии."
 goto sc05_day_plan
 
 scene sc11_alex_refuses
 bg academy_exit_corridor
-show alex neutral
+bg academy_exit_corridor_left
+show alex neutral pos=left focusx=0.436301 focusy=0.371358 scale=0.742715
 "Алекс отказывается разговаривать при свидетелях. Доверие не завоёвывают за один вечер."
 goto sc05_day_plan
 
@@ -957,7 +1122,7 @@ bg tom_room
 "В своей комнате я вспоминаю странные сбои и наконец засыпаю."
 bg dream_corridor
 "Сон переносит меня в коридор бесконечных дверей. На пороге стоит человек в сером плаще."
-show grey mocking
+show grey mocking pos=center focusx=0.490242 focusy=0.370588 scale=0.741176
 grey: "Тебе не место среди них. Ты не способен даже зажечь свет."
 tom: "Кто ты?"
 grey: "Тот голос, который ты слышишь, когда остаёшься один."
@@ -966,7 +1131,7 @@ goto sc12_first_menu
 
 scene sc12_first_menu
 bg dream_corridor
-show grey mocking
+show grey mocking pos=center focusx=0.490242 focusy=0.370588 scale=0.741176
 menu
 "Задать Серому вопрос" -> sc12_talk
 "Признать страх, но не подчиниться ему" -> sc12_accept_fear
@@ -975,9 +1140,9 @@ menu
 
 scene sc12_after_echo
 bg dream_corridor
-show grey mocking
+show grey mocking pos=center focusx=0.490242 focusy=0.370588 scale=0.741176
 "Я узнаю этот сон. Ту же ловушку дважды мне не предложат."
-show grey mocking
+show grey mocking pos=center focusx=0.490242 focusy=0.370588 scale=0.741176
 menu
 "Задать Серому вопрос" -> sc12_talk
 "Признать страх и проснуться" -> sc12_accept_fear
@@ -986,7 +1151,7 @@ menu
 scene sc12_talk
 set clue_grey = 1
 bg dream_corridor
-show grey neutral
+show grey neutral pos=center focusx=0.505003 focusy=0.377519 scale=0.755038
 grey: "Я не предсказываю будущее. Я всего лишь твой страх стать ненужным."
 menu
 "Оттолкнуть его слова" -> sc12_wake
@@ -996,7 +1161,7 @@ scene sc12_accept_fear
 set self_acceptance = self_acceptance + 2
 set clue_grey = 1
 bg dream_corridor
-show grey weakened
+show grey weakened pos=center focusx=0.503849 focusy=0.370251 scale=0.741850
 tom: "Я боюсь, но это не делает меня пустым местом."
 goto sc13_wake
 
@@ -1015,6 +1180,8 @@ hide all
 goto sc13_wake
 
 scene sc12_surrender
+set old_bond = first_bond
+set old_tour = tour_route
 set echo1_used = 1
 set echo_strain = echo_strain + 1
 set rel_lira = 0
@@ -1048,7 +1215,7 @@ set alex_incident = 0
 set alex_spoke = 0
 set clue_grey = 0
 bg dream_corridor
-show grey threatening
+show grey threatening pos=center focusx=0.498681 focusy=0.334665 scale=0.669329
 "Коридор исчезает. Серый возвращает меня к моменту первого знакомства с Эфиром, но память о прожитом дне остаётся."
 goto sc05_observatory
 
@@ -1069,7 +1236,8 @@ set rel_lira = rel_lira + 1
 set shared_dream = 1
 set clue_grey = 1
 bg ether_common_room
-show lira supportive
+bg ether_common_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Сны иногда показывают то, чего мы боимся назвать. Я помогу разобраться."
 goto sc14_morning
 
@@ -1077,7 +1245,8 @@ scene sc13_mark
 set rel_mark = rel_mark + 1
 set shared_dream = 2
 bg ether_common_room
-show mark warm_smile
+bg ether_common_room_right
+show mark warm_smile pos=right focusx=0.568649 focusy=0.370588 scale=0.741176
 mark: "Чужой страх нельзя вырезать из человека. Но рядом можно остаться."
 goto sc14_morning
 
@@ -1086,14 +1255,16 @@ set rel_nika = rel_nika + 1
 set shared_dream = 3
 if echo1_used == 1 -> sc13_nika_echo
 bg ether_common_room
-show nika thoughtful
+bg ether_common_room_right
+show nika thoughtful pos=right focusx=0.593214 focusy=0.373685 scale=0.747370
 nika: "Я вижу разрыв вероятностей. Похоже, сон не совсем сон."
 goto sc14_morning
 
 scene sc13_nika_echo
 set clue_grey = 1
 bg ether_common_room
-show nika overwhelmed
+bg ether_common_room_right
+show nika overwhelmed pos=right focusx=0.577606 focusy=0.373425 scale=0.746850
 nika: "Ты уже проходил этот день. Я вижу след, хотя сама ничего не помню."
 goto sc14_morning
 
@@ -1115,7 +1286,7 @@ set skill_dream = 1
 set rel_lira = rel_lira + 1
 bg lyra_dream_room
 "Мы устраиваемся в зале снов. Лира предлагает закрыть глаза и сосредоточиться на знакомом образе двери."
-show lira dream_focus
+show lira dream_focus pos=center focusx=0.414605 focusy=0.350711 scale=0.701423
 lira: "Найди дверь, Том. И помни: во сне её нельзя открыть за другого."
 bg lucid_dream_training
 hide all
@@ -1127,7 +1298,7 @@ set skill_emotion = 1
 set rel_mark = rel_mark + 1
 bg mark_emotion_room
 "Марк приглашает меня в свою комнату для короткого упражнения с эмоциями."
-show mark emotion_focus
+show mark emotion_focus pos=center focusx=0.508138 focusy=0.372042 scale=0.744083
 mark: "Не пытайся убрать страх. Дай человеку возможность выдержать его самому."
 "Мой туман мягко отделяет одно чувство от другого."
 goto sc15_library
@@ -1137,7 +1308,7 @@ set skill_probability = 1
 set rel_nika = rel_nika + 1
 bg nika_probability_room
 "Ника раскладывает передо мной карту возможных путей."
-show nika resolute
+show nika resolute pos=center focusx=0.520258 focusy=0.372388 scale=0.744777
 nika: "Выбор остаётся твоим, даже если увидишь десять исходов."
 "На карте возникают три тропы, а под ними — одна чёрная точка."
 goto sc15_library
@@ -1149,7 +1320,8 @@ hide all
 hide all
 librarian: "Работы декана Вейра? Его книгу недавно запрашивал магистр Кейн. Но Запретная секция закрыта распоряжением администрации."
 "Кейн появляется за стеллажами с карточкой выдачи в руках."
-show kane neutral
+bg academy_library_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 kane: "Я слышал о твоём испытании, Том. Не советую интересоваться закрытыми архивами."
 set kane_met = 1
 set clue_kane = 1
@@ -1171,7 +1343,7 @@ scene sc15_follow
 set clue_kane = 1
 set kane_suspicion = 1
 bg library_service_staircase
-show kane neutral
+show kane neutral pos=center focusx=0.502674 focusy=0.373251 scale=0.746501
 "Я наблюдаю, как Кейн убирает книгу в кожаный футляр и сворачивает к служебной лестнице. За ним тянется едва заметная чёрная нить."
 goto sc16_library
 
@@ -1227,13 +1399,35 @@ scene sc16_echo_menu
 bg library_forbidden_door
 hide all
 "Я помню, к какой полке меня привела другая версия этих событий."
+if old_archive == 1 -> sc16_echo_menu_skip1
+if old_archive == 2 -> sc16_echo_menu_skip2
+if old_archive == 3 -> sc16_echo_menu_skip3
 menu
 "Восстановить маршрут книги по памяти Эха" -> sc16_memory
 "Попросить доступ у библиотекаря" -> sc16_librarian
 "Пробраться к закрытому каталогу" -> sc16_restricted
 "Следовать за Кейном" -> sc16_follow_kane
 
+scene sc16_echo_menu_skip1
+menu
+"Восстановить маршрут книги по памяти Эха" -> sc16_memory
+"Пробраться к закрытому каталогу" -> sc16_restricted
+"Следовать за Кейном" -> sc16_follow_kane
+
+scene sc16_echo_menu_skip2
+menu
+"Восстановить маршрут книги по памяти Эха" -> sc16_memory
+"Попросить доступ у библиотекаря" -> sc16_librarian
+"Следовать за Кейном" -> sc16_follow_kane
+
+scene sc16_echo_menu_skip3
+menu
+"Восстановить маршрут книги по памяти Эха" -> sc16_memory
+"Попросить доступ у библиотекаря" -> sc16_librarian
+"Пробраться к закрытому каталогу" -> sc16_restricted
+
 scene sc16_librarian
+set archive_way = 1
 set clue_dean_timeline = 1
 set clue_dean = 1
 bg academy_library
@@ -1244,6 +1438,7 @@ librarian: "Последняя запись Элиана датирована н
 goto sc17_search_routes
 
 scene sc16_restricted
+set archive_way = 2
 set clue_book = 1
 set kane_suspicion = 1
 bg library_restricted_archive
@@ -1252,6 +1447,7 @@ hide all
 goto sc17_search_routes
 
 scene sc16_follow_kane
+set archive_way = 3
 set clue_kane = 1
 set clue_siphon = 1
 bg library_service_staircase
@@ -1271,7 +1467,8 @@ scene sc17_search_routes
 bg academy_library
 hide all
 "В читальном зале я встречаю Нику и показываю ей то, что удалось узнать. Она отмечает возможные связи между исчезновением декана, закрытым архивом и центральной башней."
-show nika thoughtful
+bg academy_library_right
+show nika thoughtful pos=right focusx=0.593214 focusy=0.373685 scale=0.747370
 nika: "Похоже, все эти следы ведут к центру. Но нам ещё нужно понять почему."
 menu
 "Проверить хронологию исчезновения Элиана" -> sc17_journals
@@ -1312,7 +1509,7 @@ scene sc18_kane_office
 bg kane_office
 hide all
 "Закончив поиски в библиотеке, я отправляюсь к Кейну за объяснениями. Магистр принимает меня в кабинете с закрытыми шторами. На столе лежит схема Контура с перечёркнутым знаком Эфира."
-show kane persuasive
+show kane persuasive pos=center focusx=0.491660 focusy=0.372006 scale=0.744012
 kane: "Любопытство иногда опаснее незнания. Чего ты хочешь?"
 menu
 "Спросить об исчезнувшем Элиане" -> sc18_ask_dean
@@ -1323,7 +1520,7 @@ menu
 scene sc18_ask_dean
 set clue_kane = 1
 bg kane_office
-show kane neutral
+show kane neutral pos=center focusx=0.502674 focusy=0.373251 scale=0.746501
 kane: "Он решил, что академии можно помочь, нарушив её правила. Это стоило ему слишком дорого."
 if clue_dean_timeline == 1 -> sc18_contradiction
 goto sc19_investigation_hub
@@ -1331,7 +1528,7 @@ goto sc19_investigation_hub
 scene sc18_contradiction
 set proof_strength = proof_strength + 1
 bg kane_office
-show kane scared
+show kane scared pos=center focusx=0.500000 focusy=0.372006 scale=0.744012
 tom: "Записи говорят, что он был здесь в ночь исчезновения. Вы скрываете правду."
 "Впервые Кейн не находит ответа сразу."
 goto sc19_investigation_hub
@@ -1343,7 +1540,7 @@ set kane_suspicion = 1
 bg kane_office
 hide all
 tom: "На схеме четыре источника и один сток. Почему энергия не возвращается?"
-show kane persuasive
+show kane persuasive pos=center focusx=0.491660 focusy=0.372006 scale=0.744012
 kane: "Потому что иногда, чтобы спасти целое, приходится взять у каждого понемногу."
 goto sc19_investigation_hub
 
@@ -1356,7 +1553,7 @@ goto sc19_investigation_hub
 scene sc18_pretend
 set kane_suspicion = 1
 bg kane_office
-show kane neutral
+show kane neutral pos=center focusx=0.502674 focusy=0.373251 scale=0.746501
 kane: "Учебники на втором этаже. А запрещённые архивы оставь старшим."
 "Я выхожу и ещё у двери слышу, как Кейн просит усилить охрану."
 goto sc19_investigation_hub
@@ -1364,7 +1561,7 @@ goto sc19_investigation_hub
 scene sc18_accuse
 set kane_suspicion = 1
 bg kane_office
-show kane scared
+show kane scared pos=center focusx=0.500000 focusy=0.372006 scale=0.744012
 kane: "Ты ещё не знаешь, что я пытаюсь предотвратить."
 "Его слова звучат не как угроза, а как признание в страхе."
 goto sc19_investigation_hub
@@ -1381,11 +1578,12 @@ menu
 "Проследить за Кейном" -> sc19c_kane_watch
 
 scene sc19a_mira
-bg academy_water_canals
 hide all
+bg academy_water_canals_cg
 "Я отправляюсь к водным каналам и обращаюсь к Мире из Аквы. Она показывает участок, где вода больше не удерживает следы вчерашних заклинаний."
 set mira_met = 1
-show mira alarmed
+bg academy_water_canals
+show mira alarmed pos=center focusx=0.457643 focusy=0.372647 scale=0.745294
 mira: "Вода никуда не делась. Она теряет магическую память. Кто-то забирает способность откликаться."
 menu
 "Поверить Мире и вместе снять показания" -> sc19a_open
@@ -1398,7 +1596,7 @@ set route_count = route_count + 1
 set rel_mira = rel_mira + 1
 set clue_mira = 1
 bg academy_water_canals
-show mira relieved
+show mira relieved pos=center focusx=0.457643 focusy=0.370844 scale=0.741689
 "Мира записывает показания вместе со мной. Её данные подтверждают отток к центральной башне."
 goto sc19_investigation_hub
 
@@ -1408,7 +1606,7 @@ set route_count = route_count + 1
 set clue_mira = 1
 set proof_strength = proof_strength + 1
 bg academy_water_canals
-show mira thoughtful
+show mira thoughtful pos=center focusx=0.478361 focusy=0.372647 scale=0.745294
 mira: "Правильно, что хочешь проверить. Давай снимем показания: доверие не заменяет точных данных."
 goto sc19_investigation_hub
 
@@ -1416,7 +1614,7 @@ scene sc19a_distance
 set route_mira = 1
 set route_count = route_count + 1
 bg academy_water_canals
-show mira neutral
+show mira neutral pos=center focusx=0.482965 focusy=0.371872 scale=0.743745
 "Я запоминаю её рассказ, но не забираю журнал измерений. Позднее может не хватить именно бумаги."
 goto sc19_investigation_hub
 
@@ -1447,7 +1645,8 @@ set clue_veld = 1
 set trust_veld = trust_veld + 1
 bg academy_dead_park
 "Я прошу Вельда подойти к мёртвому участку и объяснить, напоминает ли это прежний опыт."
-show veld guilty
+bg academy_dead_park_right
+show veld guilty pos=right focusx=0.600948 focusy=0.353546 scale=0.707093
 veld: "Холт, Элиан и я строили Контур ради равновесия. Тогда мы ещё не знали, во что он превратится."
 goto sc19_investigation_hub
 
@@ -1459,19 +1658,22 @@ set rel_alex = rel_alex + 1
 set clue_siphon = 1
 bg academy_dead_park
 "Алекс соглашается проверить, как его магия ведёт себя на этом участке."
-show alex worried
+bg academy_dead_park_left
+show alex worried pos=left focusx=0.437546 focusy=0.370588 scale=0.741176
 alex: "Мой огонь гаснет здесь раньше, чем я успеваю произнести формулу. Значит, проблема реальная."
 goto sc19_investigation_hub
 
 scene sc19b_alex_distant
 bg academy_dead_park
-show alex worried
+bg academy_dead_park_left
+show alex worried pos=left focusx=0.437546 focusy=0.370588 scale=0.741176
 "Алекс отказывается помогать. Я фиксирую мёртвый участок сам, но не получаю независимого свидетельства Игниса."
 goto sc19_investigation_hub
 
 scene sc19c_kane_watch
 bg central_tower_service_gate
-show kane neutral
+bg central_tower_service_gate_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 "У служебных ворот центральной башни я устраиваюсь так, чтобы не попасться страже. Вскоре Кейн появляется с ящиком кристаллов."
 menu
 "Следовать за ним и запомнить маршрут" -> sc19c_follow
@@ -1484,7 +1686,8 @@ set route_count = route_count + 1
 set clue_kane = 1
 set clue_siphon = 1
 bg central_tower_service_gate
-show kane neutral
+bg central_tower_service_gate_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 "Я вижу, как ящик опускают под центральную башню. Оттуда не доносится ни единого обратного импульса."
 goto sc19_investigation_hub
 
@@ -1503,7 +1706,8 @@ set route_count = route_count + 1
 set clue_ren = 1
 set clue_kane = 1
 bg central_tower_service_gate
-show ren determined
+bg central_tower_service_gate_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "Я отвлеку печать, а ты посмотри, куда уходят кристаллы. Только осторожно."
 "Пока Рен отвлекает внимание охраны, я замечаю, куда уносят ящик."
 goto sc19_investigation_hub
@@ -1514,7 +1718,8 @@ set route_kane = 1
 set route_count = route_count + 1
 set clue_kane = 1
 bg central_tower_service_gate
-show alex confident
+bg central_tower_service_gate_left
+show alex confident pos=left focusx=0.432204 focusy=0.371615 scale=0.743230
 alex: "Я покажу огонь стражникам. Один раз, и мы в расчёте."
 "Пользуюсь его сигналом и слежу за движением кристаллов."
 goto sc19_investigation_hub
@@ -1586,9 +1791,11 @@ scene sc21_group
 set rel_lira = rel_lira + 1
 set rel_mark = rel_mark + 1
 bg ether_investigation_room
-show lira supportive
+bg ether_investigation_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Давай сверим твои наблюдения с нашими. Даже во сне нельзя судить обо всём по одному образу."
-show mark serious
+bg ether_investigation_room_right
+show mark serious pos=right focusx=0.552439 focusy=0.372407 scale=0.744813
 mark: "Согласен. Не будем принимать страх за доказательство."
 if evidence_count >= 3 -> sc21_proof_three
 if evidence_count >= 1 -> sc21_proof_two
@@ -1612,7 +1819,8 @@ goto sc22_trap
 scene sc21_single
 set proof_strength = 1
 bg ether_investigation_room
-show nika overwhelmed
+bg ether_investigation_room_right
+show nika overwhelmed pos=right focusx=0.577606 focusy=0.373425 scale=0.746850
 "Я слишком тороплюсь с выводом. Ника молчит, и это молчание настораживает."
 goto sc22_trap
 
@@ -1622,7 +1830,8 @@ hide all
 "Отложив бумаги, я присаживаюсь у камина передохнуть. Усталость берёт своё: я ненадолго засыпаю прямо в гостиной."
 bg dream_corridor_trap
 "Во сне я снова в обсерватории, но теперь любая дверь ведёт обратно в один коридор. Серый ждёт у лестницы, стены сжимаются с каждым шагом."
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 grey: "Здесь не поможет сила. Ты либо изменишь путь, либо вернёшься назад."
 if echo2_used == 1 -> sc22_menu_after_echo
 if skill_dream == 1 -> sc22_menu_dream
@@ -1631,7 +1840,8 @@ goto sc22_menu_probability
 
 scene sc22_menu_dream
 bg dream_corridor_trap
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 menu
 "Открыть новую дверь с помощью навыка Лиры" -> sc22_dream
 "Разорвать ловушку грубой силой" -> sc22_force
@@ -1639,7 +1849,8 @@ menu
 
 scene sc22_menu_emotion
 bg dream_corridor_trap
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 menu
 "Разделить страх по совету Марка" -> sc22_emotion
 "Разорвать ловушку грубой силой" -> sc22_force
@@ -1647,7 +1858,8 @@ menu
 
 scene sc22_menu_probability
 bg dream_corridor_trap
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 menu
 "Выбрать разрыв между вероятностями" -> sc22_probability
 "Разорвать ловушку грубой силой" -> sc22_force
@@ -1657,7 +1869,8 @@ scene sc22_menu_after_echo
 bg dream_corridor_trap
 hide all
 "В памяти остаётся карта прошлого сна. Повторять Эхо нельзя, но его урок остаётся со мной."
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 menu
 "Использовать изученный навык и память Эха" -> sc22_echo_escape
 "Прорваться силой" -> sc22_force
@@ -1666,7 +1879,8 @@ scene sc22_dream
 set resonance_control = resonance_control + 1
 bg dream_corridor_trap
 "Вспоминаю утреннее занятие с Лирой. В этом сне её совет звучит почти как живой голос."
-show lira dream_focus
+bg dream_corridor_trap_left
+show lira dream_focus pos=left focusx=0.326109 focusy=0.350711 scale=0.701423
 lira: "Ты можешь представить дверь, но шагнуть должен сам."
 "Я раскрываю проход там, где его не было."
 goto sc23_after_trap
@@ -1675,7 +1889,8 @@ scene sc22_emotion
 set rel_mark = rel_mark + 1
 bg dream_corridor_trap
 "Вспоминаю, чему утром учил Марк. Его слова звучат в моей памяти."
-show mark emotion_focus
+bg dream_corridor_trap_right
+show mark emotion_focus pos=right focusx=0.602105 focusy=0.372042 scale=0.744083
 mark: "Страх не враг. Дай ему пройти сквозь тебя."
 "Стены перестают давить, когда я признаю, что боюсь."
 goto sc23_after_trap
@@ -1684,7 +1899,8 @@ scene sc22_probability
 set rel_nika = rel_nika + 1
 bg dream_corridor_trap
 "Вместо того чтобы искать правильную дверь, я вспоминаю совет Ники."
-show nika resolute
+bg dream_corridor_trap_right
+show nika resolute pos=right focusx=0.586076 focusy=0.372388 scale=0.744777
 nika: "Выбери исход, даже если не можешь доказать, что он лучший."
 "Я шагаю в промежуток между двумя версиями коридора."
 goto sc23_after_trap
@@ -1706,11 +1922,13 @@ goto sc23_after_trap
 
 scene sc22_force_weak
 bg dream_corridor_trap
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 "Выход даётся ценой боли. Связь с Эфиром едва не рвётся."
 goto sc23_after_trap
 
 scene sc22_surrender
+set old_archive = archive_way
 set echo2_used = 1
 set echo_strain = echo_strain + 1
 set clue_dean = a2_clue_dean
@@ -1738,7 +1956,8 @@ set route_count = 0
 set evidence_count = 0
 set kane_suspicion = 0
 bg dream_corridor_trap
-show grey threatening
+bg dream_corridor_trap_left
+show grey threatening pos=left focusx=0.404749 focusy=0.334665 scale=0.669329
 "Коридор схлопывается. Время возвращает меня в библиотеку; память остаётся, но Эфир становится нестабильнее."
 goto sc16_library
 
@@ -1757,11 +1976,13 @@ set rel_lira = rel_lira + 1
 set rel_mark = rel_mark + 1
 set rel_nika = rel_nika + 1
 bg ether_common_room
-show lira supportive
+bg ether_common_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Дальше идём вместе."
-show mark serious
+bg ether_common_room_right
+show mark serious pos=right focusx=0.552439 focusy=0.372407 scale=0.744813
 mark: "Только не решай за нас, чем рисковать."
-show nika resolute
+show nika resolute pos=right focusx=0.586076 focusy=0.372388 scale=0.744777
 nika: "Я выберу свою часть пути."
 goto sc24_dean_signal
 
@@ -1775,28 +1996,32 @@ menu
 scene sc23_one_lira
 set rel_lira = rel_lira + 1
 bg ether_common_room
-show lira supportive
+bg ether_common_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Если сон вернётся, позови меня. Не прячься за дверью в одиночку."
 goto sc24_dean_signal
 
 scene sc23_one_mark
 set rel_mark = rel_mark + 1
 bg ether_common_room
-show mark warm_smile
+bg ether_common_room_right
+show mark warm_smile pos=right focusx=0.568649 focusy=0.370588 scale=0.741176
 mark: "Спасибо, что доверил мне то, чего боишься."
 goto sc24_dean_signal
 
 scene sc23_one_nika
 set rel_nika = rel_nika + 1
 bg ether_common_room
-show nika thoughtful
+bg ether_common_room_right
+show nika thoughtful pos=right focusx=0.593214 focusy=0.373685 scale=0.747370
 nika: "Повтор не гарантирует правильного выбора. Но теперь мы хотя бы знаем о нём."
 goto sc24_dean_signal
 
 scene sc23_hide
 set team_all = 0
 bg ether_common_room
-show lira scared
+bg ether_common_room_left
+show lira scared pos=left focusx=0.428520 focusy=0.374634 scale=0.749268
 "Я говорю, что просто задремал и увидел кошмар. Лира не верит, что всё так просто, но не настаивает."
 goto sc24_dean_signal
 
@@ -1806,7 +2031,8 @@ hide all
 "Когда я прихожу в себя, Вельд зовёт меня вниз: у старого маятника появился необычный сигнал. Под обсерваторией, в треснувшем кристалле, слышится голос сквозь помехи."
 hide all
 elian: "Если кто-то слышит... Контур не распределяет силу. Он удерживает меня."
-show veld concerned
+bg underground_pendulum_chamber_right
+show veld concerned pos=right focusx=0.597277 focusy=0.372391 scale=0.744781
 veld: "Элиан? Это ты? Я думал, что потерял тебя навсегда."
 menu
 "Попросить Вельда рассказать всю историю" -> sc24_veld
@@ -1817,7 +2043,8 @@ scene sc24_veld
 set clue_veld = 1
 set trust_veld = trust_veld + 1
 bg underground_pendulum_chamber
-show veld guilty
+bg underground_pendulum_chamber_right
+show veld guilty pos=right focusx=0.600948 focusy=0.353546 scale=0.707093
 veld: "Мы трое — Холт, Элиан и я — строили первый Контур ради равновесия. Когда опыт сорвался, Кейн обещал всё исправить, но продолжил вытягивать силу. Послушай: этот ритм можно запомнить."
 set signal_frequency_known = 1
 goto sc25_hidden_way
@@ -1846,7 +2073,8 @@ goto sc25_hidden_way
 
 scene sc24_failed
 bg underground_pendulum_chamber
-show veld concerned
+bg underground_pendulum_chamber_right
+show veld concerned pos=right focusx=0.597277 focusy=0.372391 scale=0.744781
 "Сигнал срывается. Вельд уверен: остались другие следы, ведущие в тайную комнату."
 goto sc25_hidden_way
 
@@ -1929,7 +2157,7 @@ set quiet_entry = 1
 set rel_mira = rel_mira + 1
 bg underground_water_passage
 "Я обращаюсь к Мире за помощью. Она проводит меня вдоль подземного водного канала, к боковому входу."
-show mira thoughtful
+show mira thoughtful pos=center focusx=0.478361 focusy=0.372647 scale=0.745294
 mira: "Там, где вода помнит дорогу, всегда есть проход."
 "За поворотом обнаруживается путь к кабинету Элиана."
 goto sc26_dean_room
@@ -2010,7 +2238,8 @@ goto sc27_message
 scene sc27_projection
 bg underground_pendulum_chamber
 "Артефакт откликается на голос и на миг воссоздаёт облик декана."
-show elian warning
+bg underground_pendulum_chamber_left
+show elian warning pos=left focusx=0.434875 focusy=0.371101 scale=0.742202
 elian: "Не пытайся заменить Кейна собой. Один человек не должен становиться центром всех потоков."
 goto sc27_message
 
@@ -2018,7 +2247,8 @@ scene sc27_message
 bg underground_pendulum_chamber
 hide all
 "Вельд наконец объясняет, почему голос звучит из кристалла: Элиан стал живым якорем Контура, пытаясь остановить опыт. Его сознание всё ещё связано с центральным кристаллом."
-show veld very_serious
+bg underground_pendulum_chamber_right
+show veld very_serious pos=right focusx=0.547116 focusy=0.371828 scale=0.743655
 veld: "Мы обязаны ему жизнью. Но нельзя спасать его ценой целой академии."
 menu
 "Пообещать спасти Элиана" -> sc27_promise
@@ -2038,7 +2268,8 @@ set proof_strength = proof_strength + 1
 bg underground_pendulum_chamber
 hide all
 tom: "Если придётся выбирать, я не пожертвую всеми факультетами ради одного человека."
-show veld reassuring
+bg underground_pendulum_chamber_right
+show veld reassuring pos=right focusx=0.572561 focusy=0.372600 scale=0.745200
 veld: "Элиан сам сказал бы то же самое."
 goto sc27_return_to_observatory
 
@@ -2047,7 +2278,8 @@ set trust_veld = 0
 bg underground_pendulum_chamber
 hide all
 tom: "Ты знал об опасности Контура и всё равно позволил нам идти вслепую."
-show veld guilty
+bg underground_pendulum_chamber_right
+show veld guilty pos=right focusx=0.600948 focusy=0.353546 scale=0.707093
 veld: "Да. И теперь правда должна принадлежать не мне одному."
 goto sc27_return_to_observatory
 
@@ -2091,7 +2323,8 @@ goto sc28_menu
 
 scene sc28_menu
 bg ether_investigation_room
-show lira neutral
+bg ether_investigation_room_left
+show lira neutral pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 "Лира, Марк и Ника ждут у карты. Мы можем обратиться и к другим ученикам — Мире, Алексу, Рену. Но кто из них готов пойти на такой риск вместе со мной?"
 menu
 "Показать все улики и собрать команду" -> sc28_all
@@ -2103,13 +2336,42 @@ scene sc28_echo_menu
 bg ether_investigation_room
 hide all
 "Это то же утро: друзья ещё не успели выбрать план. Я помню неудачную одиночную атаку и могу изменить решение, но четвёртого Эха не будет."
+if old_team == 1 -> sc28_echo_menu_skip1
+if old_team == 2 -> sc28_echo_menu_skip2
+if old_team == 3 -> sc28_echo_menu_skip3
+if old_team == 4 -> sc28_echo_menu_skip4
 menu
 "Рассказать всем о петле и собрать команду" -> sc28_echo_tell
 "Довериться одному союзнику" -> sc28_one
 "Продумать осторожный путь" -> sc28_cautious
 "Всё равно идти одному" -> sc28_alone
 
+scene sc28_echo_menu_skip1
+menu
+"Довериться одному союзнику" -> sc28_one
+"Продумать осторожный путь" -> sc28_cautious
+"Всё равно идти одному" -> sc28_alone
+
+scene sc28_echo_menu_skip2
+menu
+"Рассказать всем о петле и собрать команду" -> sc28_echo_tell
+"Продумать осторожный путь" -> sc28_cautious
+"Всё равно идти одному" -> sc28_alone
+
+scene sc28_echo_menu_skip3
+menu
+"Рассказать всем о петле и собрать команду" -> sc28_echo_tell
+"Довериться одному союзнику" -> sc28_one
+"Всё равно идти одному" -> sc28_alone
+
+scene sc28_echo_menu_skip4
+menu
+"Рассказать всем о петле и собрать команду" -> sc28_echo_tell
+"Довериться одному союзнику" -> sc28_one
+"Продумать осторожный путь" -> sc28_cautious
+
 scene sc28_all
+set team_way = 1
 set solo_route = 0
 set selected_ally = 0
 set team_all = 1
@@ -2124,12 +2386,16 @@ scene sc28_team_ready
 set team_ready = 1
 set self_acceptance = self_acceptance + 1
 bg ether_investigation_room
-show lira supportive
+bg ether_investigation_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Ты не должен делать всё за нас."
-show mark serious
+bg ether_investigation_room_right
+show mark serious pos=right focusx=0.552439 focusy=0.372407 scale=0.744813
 mark: "И мы не должны решать за тебя."
-show nika hopeful
+show nika hopeful pos=right focusx=0.568858 focusy=0.373425 scale=0.746850
 nika: "Зато можем выбрать вместе."
+hide all
+bg ether_investigation_room_cg
 "Команда принимает общий план: каждый удержит свой участок Контура, а я свяжу потоки."
 goto sc29_plan
 
@@ -2146,6 +2412,7 @@ set team_ready = 0
 goto sc29_plan
 
 scene sc28_one
+set team_way = 2
 set team_all = 0
 set team_ready = 0
 set solo_route = 0
@@ -2164,7 +2431,8 @@ scene sc28_one_lira
 if rel_lira < 1 -> sc28_one_refused
 set selected_ally = 1
 bg ether_investigation_room
-show lira supportive
+bg ether_investigation_room_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Я покажу дверь, но выйти из неё нам придётся вместе."
 goto sc29_plan
 
@@ -2172,7 +2440,8 @@ scene sc28_one_mark
 if rel_mark < 1 -> sc28_one_refused
 set selected_ally = 2
 bg ether_investigation_room
-show mark warm_smile
+bg ether_investigation_room_right
+show mark warm_smile pos=right focusx=0.568649 focusy=0.370588 scale=0.741176
 mark: "Я помогу тебе справляться со страхом, если ты позволишь мне быть рядом."
 goto sc29_plan
 
@@ -2180,7 +2449,8 @@ scene sc28_one_nika
 if rel_nika < 1 -> sc28_one_refused
 set selected_ally = 3
 bg ether_investigation_room
-show nika resolute
+bg ether_investigation_room_right
+show nika resolute pos=right focusx=0.586076 focusy=0.372388 scale=0.744777
 nika: "Я не вижу безопасного будущего. Но выбираю идти с тобой."
 goto sc29_plan
 
@@ -2188,7 +2458,8 @@ scene sc28_one_mira
 if rel_mira < 1 -> sc28_one_refused
 set selected_ally = 4
 bg ether_investigation_room
-show mira thoughtful
+bg ether_investigation_room_left
+show mira thoughtful pos=left focusx=0.412589 focusy=0.372647 scale=0.745294
 mira: "У меня есть карта каналов. И я знаю, как проверять собственные выводы."
 goto sc29_plan
 
@@ -2196,7 +2467,8 @@ scene sc28_one_alex
 if rel_alex < 1 -> sc28_one_refused
 set selected_ally = 5
 bg ether_investigation_room
-show alex sincere
+bg ether_investigation_room_left
+show alex sincere pos=left focusx=0.429026 focusy=0.371872 scale=0.743745
 alex: "Не думай, что мне вдруг понравился Эфир. Просто кто-то должен показать огню дорогу."
 goto sc29_plan
 
@@ -2204,7 +2476,8 @@ scene sc28_one_ren
 if rel_ren < 1 -> sc28_one_refused
 set selected_ally = 6
 bg ether_investigation_room
-show ren determined
+bg ether_investigation_room_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "Я боюсь, но печати реагируют на меня. Может, впервые это пригодится."
 goto sc29_plan
 
@@ -2215,17 +2488,20 @@ hide all
 goto sc28_one
 
 scene sc28_cautious
+set team_way = 3
 set team_all = 0
 set team_ready = 0
 set solo_route = 0
 set selected_ally = 0
 set self_acceptance = self_acceptance + 1
 bg ether_investigation_room
-show mark worry
+bg ether_investigation_room_right
+show mark worry pos=right focusx=0.583623 focusy=0.370588 scale=0.741176
 "Я показываю только необходимые схемы. Друзья соглашаются помочь снаружи, но общий резонанс остаётся неподготовленным."
 goto sc29_plan
 
 scene sc28_alone
+set team_way = 4
 set team_all = 0
 set team_ready = 0
 set solo_route = 1
@@ -2239,11 +2515,39 @@ scene sc29_plan
 bg ether_investigation_room
 hide all
 "На карте видны четыре пути к башне. Пока я в обсерватории, нужно выбрать план: скрытность, отвлечение охраны, знания или скорость."
+if old_plan == 1 -> sc29_plan_skip1
+if old_plan == 2 -> sc29_plan_skip2
+if old_plan == 3 -> sc29_plan_skip3
+if old_plan == 4 -> sc29_plan_skip4
 menu
 "Тихо пройти по старым коридорам" -> sc29_stealth
 "Отвлечь охрану у зала стихий" -> sc29_diversion
 "Расшифровать руны и открыть служебную дверь" -> sc29_runes
 "Рискнуть и идти без подготовки" -> sc29_improvised
+
+scene sc29_plan_skip1
+menu
+"Отвлечь охрану у зала стихий" -> sc29_diversion
+"Расшифровать руны и открыть служебную дверь" -> sc29_runes
+"Рискнуть и идти без подготовки" -> sc29_improvised
+
+scene sc29_plan_skip2
+menu
+"Тихо пройти по старым коридорам" -> sc29_stealth
+"Расшифровать руны и открыть служебную дверь" -> sc29_runes
+"Рискнуть и идти без подготовки" -> sc29_improvised
+
+scene sc29_plan_skip3
+menu
+"Тихо пройти по старым коридорам" -> sc29_stealth
+"Отвлечь охрану у зала стихий" -> sc29_diversion
+"Рискнуть и идти без подготовки" -> sc29_improvised
+
+scene sc29_plan_skip4
+menu
+"Тихо пройти по старым коридорам" -> sc29_stealth
+"Отвлечь охрану у зала стихий" -> sc29_diversion
+"Расшифровать руны и открыть служебную дверь" -> sc29_runes
 
 scene sc29_stealth
 set plan = 1
@@ -2310,7 +2614,8 @@ scene sc30_holt
 bg holt_office
 hide all
 "Прежде чем идти к башне, я направляюсь в главный корпус и прошу разговора с Холтом. В кабинете показываю ему фотографию первого эксперимента из комнаты декана."
-show holt remorseful
+bg holt_office_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Мы называли Контур страховкой. Когда Элиан исчез, я испугался повторения и изолировал Эфир. Кейн продолжил опыт без нашего согласия."
 menu
 "Попросить Холта признать ошибку и помочь" -> sc30_convince
@@ -2323,7 +2628,8 @@ if trust_holt < 1 -> sc30_hesitates
 set holt_key = 1
 set trust_holt = trust_holt + 1
 bg holt_office
-show holt neutral
+bg holt_office_left
+show holt neutral pos=left focusx=0.402499 focusy=0.371811 scale=0.743623
 holt: "Ты прав. Возьми ключ от служебной двери. Остальное зависит от вас."
 goto sc31_prepare
 
@@ -2332,13 +2638,15 @@ if proof_strength < 2 -> sc30_hesitates
 set holt_key = 1
 set clue_holt = 1
 bg holt_office
-show holt remorseful
+bg holt_office_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Документы подтверждают то, от чего я отворачивался. Возьми ключ."
 goto sc31_prepare
 
 scene sc30_hesitates
 bg holt_office
-show holt remorseful
+bg holt_office_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Я не могу исправить всё одним признанием. У тебя есть другие пути в башню."
 goto sc31_prepare
 
@@ -2346,7 +2654,8 @@ scene sc30_threat
 set clue_holt = 1
 set trust_holt = 0
 bg holt_office
-show holt thoughtful
+bg holt_office_left
+show holt thoughtful pos=left focusx=0.435057 focusy=0.372130 scale=0.744260
 holt: "Моё молчание было ошибкой. Но страхом нельзя заставить меня стать лучше."
 goto sc31_prepare
 
@@ -2354,7 +2663,8 @@ scene sc30_fear
 set trust_holt = trust_holt + 1
 set clue_holt = 1
 bg holt_office
-show holt remorseful
+bg holt_office_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Я едва не стал вторым якорем. Поэтому боялся Эфира и называл страх заботой. Возьми ключ: пора перестать прятаться за запретами."
 set holt_key = 1
 goto sc31_prepare
@@ -2408,7 +2718,7 @@ scene sc31_dream_success
 set quiet_entry = 1
 bg act3_tower_service_corridor
 "Сонная завеса скрывает проход. Я вспоминаю слова Лиры."
-show lira happy
+show lira happy pos=center focusx=0.540977 focusy=0.372591 scale=0.745183
 lira: "Иногда лучший проход — тот, которого никто не ждёт."
 goto sc32_barrier
 
@@ -2432,7 +2742,8 @@ menu
 scene sc31_div_mark
 if rel_mark < 1 -> sc31_div_solo
 bg act3_elemental_diversion_hall
-show mark emotion_focus
+bg act3_elemental_diversion_hall_right
+show mark emotion_focus pos=right focusx=0.602105 focusy=0.372042 scale=0.744083
 mark: "Я помогу им не паниковать. Но не стану заставлять их ничего не чувствовать."
 set quiet_entry = 1
 goto sc32_barrier
@@ -2440,7 +2751,8 @@ goto sc32_barrier
 scene sc31_div_alex
 if rel_alex < 1 -> sc31_div_solo
 bg act3_elemental_diversion_hall
-show alex sincere
+bg act3_elemental_diversion_hall_left
+show alex sincere pos=left focusx=0.429026 focusy=0.371872 scale=0.743745
 alex: "Сейчас мой огонь нужен не для похвалы. Смотри и проходи."
 set quiet_entry = 1
 goto sc32_barrier
@@ -2448,7 +2760,8 @@ goto sc32_barrier
 scene sc31_div_ren
 if rel_ren < 1 -> sc31_div_solo
 bg act3_elemental_diversion_hall
-show ren determined
+bg act3_elemental_diversion_hall_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "Я поведу первокурсников в обход. Печати будут сбоить там, где никого нет."
 set quiet_entry = 1
 set clue_ren = 1
@@ -2567,12 +2880,14 @@ hide all
 goto sc33_confront
 
 scene sc33_confront
-bg central_tower_crystal_chamber
 hide all
+bg central_tower_crystal_chamber_cg
 "За последней дверью — огромная подземная камера. Четыре стихийных потока сходятся в центральном кристалле; чёрные нити тянут из них силу. Внутри на миг проступает лицо Элиана. У механизма стоит Кейн."
-show kane persuasive
+bg central_tower_crystal_chamber_right
+show kane persuasive pos=right focusx=0.545731 focusy=0.372006 scale=0.744012
 kane: "Я хотел удержать академию от распада и вернуть декана. Теперь только Контур может её спасти."
-show grey mocking
+bg central_tower_crystal_chamber_left
+show grey mocking pos=left focusx=0.401951 focusy=0.370588 scale=0.741176
 grey: "Послушай его. Один центр, одна воля. Наконец-то ты будешь нужен."
 menu
 "Выслушать мотивы Кейна" -> sc33_listen
@@ -2584,7 +2899,8 @@ scene sc33_listen
 set kane_understood = 1
 set self_acceptance = self_acceptance + 1
 bg central_tower_crystal_chamber
-show kane remorseful
+bg central_tower_crystal_chamber_right
+show kane remorseful pos=right focusx=0.558951 focusy=0.372862 scale=0.745724
 kane: "Я боялся, что без Элиана всё рухнет. Каждый день обещал себе, что завтра остановлюсь."
 tom: "Страх объясняет твой поступок, но не даёт права решать за остальных."
 goto sc34_last_loop
@@ -2596,27 +2912,31 @@ set kane_offer = 1
 bg central_tower_crystal_chamber
 hide all
 tom: "Ты называешь это спасением, но четыре факультета теряют силу ради одного кристалла."
-show kane scared
+bg central_tower_crystal_chamber_right
+show kane scared pos=right focusx=0.579800 focusy=0.372006 scale=0.744012
 kane: "А если перестать питать его, Элиан исчезнет окончательно. Что выберешь ты?"
 goto sc34_last_loop
 
 scene sc33_proof_weak
 bg central_tower_crystal_chamber
-show kane neutral
+bg central_tower_crystal_chamber_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 "Кейн отмахивается от моих разрозненных подозрений. Доказать ему ошибку пока нечем."
 goto sc34_last_loop
 
 scene sc33_demand
 set kane_suspicion = 1
 bg central_tower_crystal_chamber
-show kane angry
+bg central_tower_crystal_chamber_right
+show kane angry pos=right focusx=0.649909 focusy=0.370588 scale=0.741176
 kane: "А если остановка Контура убьёт декана? Ты не знаешь, какую ответственность я несу."
 goto sc34_last_loop
 
 scene sc33_offer
 set kane_offer = 1
 bg central_tower_crystal_chamber
-show kane persuasive
+bg central_tower_crystal_chamber_right
+show kane persuasive pos=right focusx=0.545731 focusy=0.372006 scale=0.744012
 kane: "Помоги мне удержать центр, Том. Никто больше не будет называть тебя бесполезным."
 "Его предложение слишком похоже на слова Серого."
 goto sc34_last_loop
@@ -2631,7 +2951,8 @@ goto sc34_first_menu
 
 scene sc34_first_menu
 bg central_tower_crystal_chamber
-show kane neutral
+bg central_tower_crystal_chamber_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 menu
 "Атаковать в одиночку и попытаться удержать весь поток (Эхо 3)" -> sc34_attack
 "Позвать союзников для совместного действия" -> sc34_call_team
@@ -2639,7 +2960,8 @@ menu
 
 scene sc34_with_artifact
 bg central_tower_crystal_chamber
-show kane neutral
+bg central_tower_crystal_chamber_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 menu
 "Атаковать в одиночку и попытаться удержать весь поток (Эхо 3)" -> sc34_attack
 "Позвать союзников для совместного действия" -> sc34_call_team
@@ -2655,22 +2977,24 @@ goto sc34_after_plain
 
 scene sc34_after_plain
 bg central_tower_crystal_chamber
-show kane neutral
+bg central_tower_crystal_chamber_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 menu
-"Снова атаковать одному, уже без возможности Эха" -> sc34_attack_again
 "Позвать союзников" -> sc34_call_team
 "Говорить с Кейном" -> sc34_talk_kane
 
 scene sc34_after_artifact
 bg central_tower_crystal_chamber
-show kane neutral
+bg central_tower_crystal_chamber_right
+show kane neutral pos=right focusx=0.564765 focusy=0.373251 scale=0.746501
 menu
-"Снова атаковать одному, уже без возможности Эха" -> sc34_attack_again
 "Позвать союзников" -> sc34_call_team
 "Говорить с Кейном" -> sc34_talk_kane
 "Показать видение Элиана" -> sc34_artifact
 
 scene sc34_attack
+set old_team = team_way
+set old_plan = plan
 set echo3_used = 1
 set echo_strain = echo_strain + 1
 set rel_lira = a3_rel_lira
@@ -2705,23 +3029,6 @@ hide all
 "Я хватаю все четыре потока. Резонанс срывается: время разворачивается к рассвету, когда мы ещё не выбрали план и не собрали команду."
 goto sc27_return_to_observatory
 
-scene sc34_attack_again
-if resonance_control < 1 -> sc34_attack_weak
-set resonance_control = resonance_control - 1
-set alert = 1
-bg central_tower_crystal_chamber
-hide all
-"На этот раз я выживаю, но не могу удержать все стихии один. Часть силы рассеивается."
-goto sc35_free_dean
-
-scene sc34_attack_weak
-set resonance_control = 0
-set alert = 1
-bg central_tower_crystal_chamber
-show grey mocking
-"Поток бросает меня на камень. Серый смеётся: сила одного человека снова оказалась ловушкой."
-goto sc35_free_dean
-
 scene sc34_call_team
 if solo_route == 1 -> sc34_no_team
 if team_ready == 1 -> sc34_team_success
@@ -2743,11 +3050,13 @@ scene sc34_team_success
 set self_acceptance = self_acceptance + 1
 bg central_tower_crystal_chamber
 "Я подаю знак союзникам. Они занимают свои места у Контура, как мы и договорились."
-show lira supportive
+bg central_tower_crystal_chamber_left
+show lira supportive pos=left focusx=0.429983 focusy=0.375235 scale=0.750470
 lira: "Мы здесь."
-show mark serious
+bg central_tower_crystal_chamber_right
+show mark serious pos=right focusx=0.552439 focusy=0.372407 scale=0.744813
 mark: "Каждый держит своё."
-show nika resolute
+show nika resolute pos=right focusx=0.586076 focusy=0.372388 scale=0.744777
 nika: "А ты свяжи наши решения, не забирая их."
 goto sc35_free_dean
 
@@ -2761,37 +3070,43 @@ goto sc34_support_ren
 
 scene sc34_support_lira
 bg central_tower_crystal_chamber
-show lira dream_focus
+bg central_tower_crystal_chamber_left
+show lira dream_focus pos=left focusx=0.326109 focusy=0.350711 scale=0.701423
 lira: "Я удержу дверь сна открытой. Остальное — твой выбор."
 goto sc35_free_dean
 
 scene sc34_support_mark
 bg central_tower_crystal_chamber
-show mark emotion_focus
+bg central_tower_crystal_chamber_right
+show mark emotion_focus pos=right focusx=0.602105 focusy=0.372042 scale=0.744083
 mark: "Я разделю страх, но не стану командовать твоими чувствами."
 goto sc35_free_dean
 
 scene sc34_support_nika
 bg central_tower_crystal_chamber
-show nika resolute
+bg central_tower_crystal_chamber_right
+show nika resolute pos=right focusx=0.586076 focusy=0.372388 scale=0.744777
 nika: "Я выбираю путь рядом с тобой, даже без гарантии."
 goto sc35_free_dean
 
 scene sc34_support_mira
 bg central_tower_crystal_chamber
-show mira defiant
+bg central_tower_crystal_chamber_left
+show mira defiant pos=left focusx=0.425152 focusy=0.373261 scale=0.746523
 mira: "Вода показывает, куда утекает энергия. Не тяни её к себе."
 goto sc35_free_dean
 
 scene sc34_support_alex
 bg central_tower_crystal_chamber
-show alex sincere
+bg central_tower_crystal_chamber_left
+show alex sincere pos=left focusx=0.429026 focusy=0.371872 scale=0.743745
 alex: "Мой огонь ещё не погас. Держи направление!"
 goto sc35_free_dean
 
 scene sc34_support_ren
 bg central_tower_crystal_chamber
-show ren determined
+bg central_tower_crystal_chamber_right
+show ren determined pos=right focusx=0.578105 focusy=0.371874 scale=0.743748
 ren: "Я отключу защитные печати, пока вы работаете. Только не оставляйте там младших."
 goto sc35_free_dean
 
@@ -2804,14 +3119,16 @@ goto sc34_kane_closed
 scene sc34_kane_redeemed
 set kane_redeemed = 1
 bg central_tower_crystal_chamber
-show kane remorseful
+bg central_tower_crystal_chamber_right
+show kane remorseful pos=right focusx=0.558951 focusy=0.372862 scale=0.745724
 kane: "Я думал, что без меня всё погибнет. Но это и есть ошибка — решать одному за всех."
 "Кейн отводит руку от механизма. Впервые поток перестаёт сопротивляться."
 goto sc35_free_dean
 
 scene sc34_kane_closed
 bg central_tower_crystal_chamber
-show kane angry
+bg central_tower_crystal_chamber_right
+show kane angry pos=right focusx=0.649909 focusy=0.370588 scale=0.741176
 kane: "Ты хочешь убедить меня словами, когда на чаше весов жизнь Элиана?"
 "Он не готов помогать без подтверждения и понимания причины."
 goto sc35_free_dean
@@ -2822,21 +3139,24 @@ set dean_echo_found = 1
 set clue_artifact = 1
 bg central_tower_crystal_chamber
 "Я поднимаю артефакт, найденный в кабинете Элиана. Остаточное видение становится различимо даже на фоне бушующего потока."
-show elian warning
+bg central_tower_crystal_chamber_left
+show elian warning pos=left focusx=0.434875 focusy=0.371101 scale=0.742202
 elian: "Кейн, отпусти центр. Я не хотел, чтобы ради меня лишали силы других."
 if kane_understood == 1 -> sc34_kane_redeemed
 goto sc35_free_dean
 
 scene sc35_free_dean
 bg central_tower_crystal_chamber
-show elian pained
+bg central_tower_crystal_chamber_left
+show elian pained pos=left focusx=0.439616 focusy=0.371872 scale=0.743745
 "Когда внимание возвращается к кристаллу, внутри него проявляется Элиан. Теперь нужно решить, как освободить живого якоря и не погубить академию."
 if resonance_control >= 2 && (team_ready == 1 || clue_book == 1 || skill_probability == 1) -> sc35_menu_sync
 goto sc35_menu_basic
 
 scene sc35_menu_sync
 bg central_tower_crystal_chamber
-show elian pained
+bg central_tower_crystal_chamber_left
+show elian pained pos=left focusx=0.439616 focusy=0.371872 scale=0.743745
 menu
 "Синхронизировать четыре потока и вывести Элиана" -> sc35_sync
 "Попросить Кейна освободить живой якорь" -> sc35_kane_help
@@ -2845,7 +3165,8 @@ menu
 
 scene sc35_menu_basic
 bg central_tower_crystal_chamber
-show elian pained
+bg central_tower_crystal_chamber_left
+show elian pained pos=left focusx=0.439616 focusy=0.371872 scale=0.743745
 menu
 "Попросить Кейна помочь исправить механизм" -> sc35_kane_help
 "Освободить декана ценой собственной магии" -> sc35_sacrifice
@@ -2863,7 +3184,8 @@ set dean_saved = 1
 bg central_tower_crystal_chamber
 hide all
 "Я нахожу правильный ритм четырёх потоков и постепенно развожу их. Кристалл освобождает человека, который стал его якорем."
-show elian hopeful
+bg central_tower_crystal_chamber_left
+show elian hopeful pos=left focusx=0.438558 focusy=0.371101 scale=0.742202
 elian: "Всё это время я ждал, что кто-нибудь поймёт: связь нельзя заменить властью."
 goto sc36_final_choice
 
@@ -2871,14 +3193,16 @@ scene sc35_kane_help
 if kane_redeemed == 0 -> sc35_kane_refuses
 set dean_saved = 1
 bg central_tower_crystal_chamber
-show kane remorseful
+bg central_tower_crystal_chamber_right
+show kane remorseful pos=right focusx=0.558951 focusy=0.372862 scale=0.745724
 kane: "Я запустил эту ловушку. Значит, должен помочь её остановить."
 "Он снимает блокировку; Элиан падает на каменную площадку — живой."
 goto sc36_final_choice
 
 scene sc35_kane_refuses
 bg central_tower_crystal_chamber
-show kane angry
+bg central_tower_crystal_chamber_right
+show kane angry pos=right focusx=0.649909 focusy=0.370588 scale=0.741176
 "Кейн не готов отказаться от единоличного контроля. Мне придётся выбрать другой способ."
 goto sc35_free_dean
 
@@ -2889,7 +3213,8 @@ set resonance_control = 0
 bg central_tower_crystal_chamber
 hide all
 "Я отдаю всю связь с Эфиром, чтобы освободить Элиана. Когда он делает вдох, серебряный туман исчезает из моих ладоней."
-show elian pained
+bg central_tower_crystal_chamber_left
+show elian pained pos=left focusx=0.439616 focusy=0.371872 scale=0.743745
 elian: "Ты не должен был платить один. Но я сделаю всё, чтобы эта жертва не была напрасной."
 goto sc36_final_choice
 
@@ -2903,7 +3228,8 @@ goto sc36_final_choice
 
 scene sc36_final_choice
 bg central_tower_crystal_chamber
-show grey mocking
+bg central_tower_crystal_chamber_left
+show grey mocking pos=left focusx=0.401951 focusy=0.370588 scale=0.741176
 "Внешние потоки всё ещё связаны с кристаллом. Нужно решить, что делать с оставшейся энергией и самим Контуром. Серый шепчет, что легче всего подчинить всё себе."
 if self_sacrifice == 1 -> sc36_restricted
 if core_sealed == 1 -> sc36_restricted
@@ -2912,7 +3238,8 @@ goto sc36_full_menu
 
 scene sc36_full_menu
 bg central_tower_crystal_chamber
-show grey mocking
+bg central_tower_crystal_chamber_left
+show grey mocking pos=left focusx=0.401951 focusy=0.370588 scale=0.741176
 menu
 "Разделить силу между всеми, кто согласился помочь" -> sc36_share
 "Вернуть силу академии, оставив себе только искру" -> sc36_return
@@ -2921,7 +3248,8 @@ menu
 
 scene sc36_offer_menu
 bg central_tower_crystal_chamber
-show kane persuasive
+bg central_tower_crystal_chamber_right
+show kane persuasive pos=right focusx=0.545731 focusy=0.372006 scale=0.744012
 menu
 "Разделить силу между всеми, кто согласился помочь" -> sc36_share
 "Вернуть силу академии, оставив себе только искру" -> sc36_return
@@ -2966,7 +3294,8 @@ goto sc37_endings
 scene sc36_join
 set ending_choice = 5
 bg central_tower_crystal_chamber
-show kane persuasive
+bg central_tower_crystal_chamber_right
+show kane persuasive pos=right focusx=0.545731 focusy=0.372006 scale=0.744012
 tom: "Мы с тобой сможем удержать центр, Кейн."
 goto sc37_endings
 
@@ -2993,11 +3322,14 @@ scene scEnd_common_resonance
 bg central_tower_crystal_chamber
 hide all
 "Следуя общему плану, мы разводим четыре потока по факультетам. Каждый союзник удерживает свою часть, а я связываю наши усилия, не присваивая ни одну стихию."
-show elian hopeful
+bg central_tower_crystal_chamber_left
+show elian hopeful pos=left focusx=0.438558 focusy=0.371101 scale=0.742202
 elian: "Контур больше не ловушка. Спасибо, что сумели действовать вместе."
-show kane remorseful
+bg central_tower_crystal_chamber_right
+show kane remorseful pos=right focusx=0.558951 focusy=0.372862 scale=0.745724
 kane: "Я принимаю ответственность. И больше не стану решать за других."
-show holt remorseful
+bg central_tower_crystal_chamber_left
+show holt remorseful pos=left focusx=0.436421 focusy=0.372937 scale=0.745874
 holt: "Эфир был изолирован по моей ошибке. С сегодняшнего дня это изменится."
 hide all
 bg act3_ending_common
@@ -3017,14 +3349,14 @@ scene scEnd_spark_sacrifice
 bg act3_ending_spark
 hide all
 "Когда мы возвращаемся в обсерваторию, Элиан уже свободен, но моя связь с Эфиром исчезла. Теперь мне предстоит учиться жить без неё."
-show elian pained
+show elian pained pos=center focusx=0.505525 focusy=0.371872 scale=0.743745
 elian: "Ты отдал больше, чем должен был. Теперь мы обязаны дать тебе место среди нас."
 goto scEnd_spark_close
 
 scene scEnd_spark_dean
 bg act3_ending_spark
 "После остановки Контура мы встречаемся с Элианом в обсерватории."
-show elian hopeful
+show elian hopeful pos=center focusx=0.504604 focusy=0.371101 scale=0.742202
 elian: "Ты вернул мне жизнь. Академия не забудет этого."
 "Мы начинаем восстанавливать факультет вместе."
 goto scEnd_spark_close
@@ -3073,9 +3405,11 @@ goto scEnd_guardian_title
 scene scEnd_guardian_team
 bg act3_ending_guardian
 "Позже друзья приходят ко мне в башню."
-show lira sad
+bg act3_ending_guardian_left
+show lira sad pos=left focusx=0.438910 focusy=0.375043 scale=0.750087
 lira: "Мы будем возвращаться, пока не найдём способ тебя освободить."
-show mark warm_smile
+bg act3_ending_guardian_right
+show mark warm_smile pos=right focusx=0.568649 focusy=0.370588 scale=0.741176
 mark: "Твоя ответственность не означает, что ты снова остался один."
 goto scEnd_guardian_title
 
@@ -3096,7 +3430,7 @@ bg act3_ending_quiet
 hide all
 "Кристалл раскалывается, и отток прекращается. Вместе с ним исчезает привычная система передачи стихийной силы. Магия остаётся, но академии предстоит научиться обходиться без общего источника."
 if dean_saved == 1 -> scEnd_quiet_saved
-"Спасти Элиана из разрушенного механизма не удалось. Его записи остаются свидетельством того, к чему привела тайна."
+"Когда осколки гаснут, я слышу дыхание Элиана. Связь с Контуром разорвана. Декан жив, но слишком слаб, чтобы подняться. Вельд помогает мне отнести его в лазарет. После нескольких дней лечения Элиан узнаёт нас и просит принести свои записи."
 goto scEnd_quiet_title
 
 scene scEnd_quiet_saved
@@ -3115,7 +3449,7 @@ scene scEnd_grey_circle
 bg act3_ending_grey
 hide all
 "Вместо свободного обмена сила снова замыкается на одном центре. Контур на миг затихает, но затем вновь втягивает потоки факультетов."
-show grey threatening
+show grey threatening pos=center focusx=0.498681 focusy=0.334665 scale=0.669329
 grey: "Ты хотел стать нужным. Теперь без тебя система не работает."
 "Проходит время, и я всё реже отличаю собственные желания от голоса Серого. На стене появляется тот же пустой круг, что был на моём конверте."
 hide all

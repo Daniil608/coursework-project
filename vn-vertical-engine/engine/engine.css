@@ -3256,3 +3256,38 @@ video {
   outline-offset: 2px;
 }
 
+
+/* =========================================================
+   Академия Эфира: тест визуального баланса, вариант 5.
+   Исходные фоны, спрайты и сценарий не меняются.
+   5 px размытия в исходнике высотой 1728 px соответствуют
+   4.1667 px при эталонной высоте движка 1440 px.
+   ========================================================= */
+:root {
+  --ether-dialog-bg-blur: 4.1667px;
+  --ether-dialog-bg-saturation: 0.90;
+  --ether-dialog-bg-contrast: 0.98;
+  --ether-dialog-bg-brightness: 0.96;
+  --ether-sprite-saturation: 1.15;
+  --ether-sprite-contrast: 1.14;
+  --ether-sprite-brightness: 1.015;
+}
+
+/* Фон приглушается только при видимом спрайте.
+   Встроенные иллюстрации и общие планы без спрайта остаются чёткими.
+   Боковой blur-слой, видео, панорамы и интерфейс не затрагиваются. */
+#novelWindow:has(#charFrame:not(.hidden) > #charLayer:not(.hidden)[src]:not([src=""]))
+  > :is(#bgLayer, img.visual-bg-crossfade) {
+  filter: blur(calc(var(--ether-dialog-bg-blur) * var(--viewportScale)))
+    saturate(var(--ether-dialog-bg-saturation))
+    contrast(var(--ether-dialog-bg-contrast))
+    brightness(var(--ether-dialog-bg-brightness));
+}
+
+/* Сохраняем исходную тень движка и прозрачность спрайта. */
+#charLayer {
+  filter: saturate(var(--ether-sprite-saturation))
+    contrast(var(--ether-sprite-contrast))
+    brightness(var(--ether-sprite-brightness))
+    drop-shadow(0 var(--char-shadow-y) var(--char-shadow-blur) var(--char-shadow-color));
+}
